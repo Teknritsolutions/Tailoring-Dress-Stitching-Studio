@@ -1,0 +1,3801 @@
+{
+    "pages": [
+        {
+            "name": "404",
+            "width": 320
+        },
+        {
+            "name": "index",
+            "width": 320
+        },
+        {
+            "name": "home-2",
+            "width": 320
+        },
+        {
+            "name": "about",
+            "width": 320
+        },
+        {
+            "name": "services",
+            "width": 320
+        },
+        {
+            "name": "service-details",
+            "width": 320
+        },
+        {
+            "name": "fabric-gallery",
+            "width": 320
+        },
+        {
+            "name": "pricing",
+            "width": 320
+        },
+        {
+            "name": "blog",
+            "width": 320
+        },
+        {
+            "name": "blog-details",
+            "width": 320
+        },
+        {
+            "name": "contact",
+            "width": 320
+        },
+        {
+            "name": "coming-soon",
+            "width": 320
+        },
+        {
+            "name": "404",
+            "width": 390
+        },
+        {
+            "name": "index",
+            "width": 390
+        },
+        {
+            "name": "home-2",
+            "width": 390
+        },
+        {
+            "name": "about",
+            "width": 390
+        },
+        {
+            "name": "services",
+            "width": 390
+        },
+        {
+            "name": "service-details",
+            "width": 390
+        },
+        {
+            "name": "fabric-gallery",
+            "width": 390
+        },
+        {
+            "name": "pricing",
+            "width": 390
+        },
+        {
+            "name": "blog",
+            "width": 390
+        },
+        {
+            "name": "blog-details",
+            "width": 390
+        },
+        {
+            "name": "contact",
+            "width": 390
+        },
+        {
+            "name": "coming-soon",
+            "width": 390
+        },
+        {
+            "name": "404",
+            "width": 768
+        },
+        {
+            "name": "index",
+            "width": 768
+        },
+        {
+            "name": "home-2",
+            "width": 768
+        },
+        {
+            "name": "about",
+            "width": 768
+        },
+        {
+            "name": "services",
+            "width": 768
+        },
+        {
+            "name": "service-details",
+            "width": 768
+        },
+        {
+            "name": "fabric-gallery",
+            "width": 768
+        },
+        {
+            "name": "pricing",
+            "width": 768
+        },
+        {
+            "name": "blog",
+            "width": 768
+        },
+        {
+            "name": "blog-details",
+            "width": 768
+        },
+        {
+            "name": "contact",
+            "width": 768
+        },
+        {
+            "name": "coming-soon",
+            "width": 768
+        },
+        {
+            "name": "404",
+            "width": 992
+        },
+        {
+            "name": "index",
+            "width": 992
+        },
+        {
+            "name": "home-2",
+            "width": 992
+        },
+        {
+            "name": "about",
+            "width": 992
+        },
+        {
+            "name": "services",
+            "width": 992
+        },
+        {
+            "name": "service-details",
+            "width": 992
+        },
+        {
+            "name": "fabric-gallery",
+            "width": 992
+        },
+        {
+            "name": "pricing",
+            "width": 992
+        },
+        {
+            "name": "blog",
+            "width": 992
+        },
+        {
+            "name": "blog-details",
+            "width": 992
+        },
+        {
+            "name": "contact",
+            "width": 992
+        },
+        {
+            "name": "coming-soon",
+            "width": 992
+        },
+        {
+            "name": "404",
+            "width": 1280
+        },
+        {
+            "name": "index",
+            "width": 1280
+        },
+        {
+            "name": "home-2",
+            "width": 1280
+        },
+        {
+            "name": "about",
+            "width": 1280
+        },
+        {
+            "name": "services",
+            "width": 1280
+        },
+        {
+            "name": "service-details",
+            "width": 1280
+        },
+        {
+            "name": "fabric-gallery",
+            "width": 1280
+        },
+        {
+            "name": "pricing",
+            "width": 1280
+        },
+        {
+            "name": "blog",
+            "width": 1280
+        },
+        {
+            "name": "blog-details",
+            "width": 1280
+        },
+        {
+            "name": "contact",
+            "width": 1280
+        },
+        {
+            "name": "coming-soon",
+            "width": 1280
+        },
+        {
+            "name": "404",
+            "width": 1440
+        },
+        {
+            "name": "index",
+            "width": 1440
+        },
+        {
+            "name": "home-2",
+            "width": 1440
+        },
+        {
+            "name": "about",
+            "width": 1440
+        },
+        {
+            "name": "services",
+            "width": 1440
+        },
+        {
+            "name": "service-details",
+            "width": 1440
+        },
+        {
+            "name": "fabric-gallery",
+            "width": 1440
+        },
+        {
+            "name": "pricing",
+            "width": 1440
+        },
+        {
+            "name": "blog",
+            "width": 1440
+        },
+        {
+            "name": "blog-details",
+            "width": 1440
+        },
+        {
+            "name": "contact",
+            "width": 1440
+        },
+        {
+            "name": "coming-soon",
+            "width": 1440
+        },
+        {
+            "name": "404",
+            "width": 1920
+        },
+        {
+            "name": "index",
+            "width": 1920
+        },
+        {
+            "name": "home-2",
+            "width": 1920
+        },
+        {
+            "name": "about",
+            "width": 1920
+        },
+        {
+            "name": "services",
+            "width": 1920
+        },
+        {
+            "name": "service-details",
+            "width": 1920
+        },
+        {
+            "name": "fabric-gallery",
+            "width": 1920
+        },
+        {
+            "name": "pricing",
+            "width": 1920
+        },
+        {
+            "name": "blog",
+            "width": 1920
+        },
+        {
+            "name": "blog-details",
+            "width": 1920
+        },
+        {
+            "name": "contact",
+            "width": 1920
+        },
+        {
+            "name": "coming-soon",
+            "width": 1920
+        }
+    ],
+    "images": [
+        {
+            "source": "home-hero-custom-tailoring.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 55.859375,
+                "top": 0,
+                "width": 988.28125,
+                "height": 1375
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/suit.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 119.97639808562235,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/kids.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 119.97639808562235,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/alteration.webp",
+            "position": "50% 40%",
+            "visibleCrop": {
+                "left": 59.988199042811175,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 15,
+                "top": 0,
+                "width": 1170,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/kurti.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/festive.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 15,
+                "top": 0,
+                "width": 1170,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/custom-suit.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/evening.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 15,
+                "top": 0,
+                "width": 1170,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-1/fitting.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 231.8181818181818,
+                "top": 0,
+                "width": 736.3636363636364,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 320
+        },
+        {
+            "source": "home-2/hero.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 240,
+                "top": 0,
+                "width": 720,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 320
+        },
+        {
+            "source": "home-2/occasion.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 171,
+                "top": 0,
+                "width": 858,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 320
+        },
+        {
+            "source": "home-2/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 171,
+                "top": 0,
+                "width": 858,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 320
+        },
+        {
+            "source": "home-2/measurements.webp",
+            "position": "35% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 320
+        },
+        {
+            "source": "home-2/fabric-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 40.43478260869563,
+                "top": 0,
+                "width": 1119.1304347826087,
+                "height": 900.0000000000001
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 320
+        },
+        {
+            "source": "home-2/studio.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 229.71428571428572,
+                "top": 0,
+                "width": 740.5714285714286,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 320
+        },
+        {
+            "source": "home-2/journey-workshop.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1024,
+                "height": 1208.888888888889
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 320
+        },
+        {
+            "source": "about/hero.webp",
+            "position": "65% 0%",
+            "visibleCrop": {
+                "left": 359.8421883219358,
+                "top": 0,
+                "width": 646.396633350868,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 320
+        },
+        {
+            "source": "about/story.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 231.8181818181818,
+                "top": 0,
+                "width": 736.3636363636364,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 320
+        },
+        {
+            "source": "about/mira.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 60,
+                "top": 0,
+                "width": 1080,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 320
+        },
+        {
+            "source": "about/anaya.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 60,
+                "top": 0,
+                "width": 1080,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 320
+        },
+        {
+            "source": "about/leena.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 60,
+                "top": 0,
+                "width": 1080,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 320
+        },
+        {
+            "source": "about/promise.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 231.8181818181818,
+                "top": 0,
+                "width": 736.3636363636364,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 320
+        },
+        {
+            "source": "services/kids.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.988199042811175,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 320
+        },
+        {
+            "source": "services/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.988199042811175,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 320
+        },
+        {
+            "source": "services/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 144.375,
+                "top": 0,
+                "width": 911.25,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 320
+        },
+        {
+            "source": "services/pattern.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 144.375,
+                "top": 0,
+                "width": 911.25,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 320
+        },
+        {
+            "source": "service-details/hero.webp",
+            "position": "30% 0%",
+            "visibleCrop": {
+                "left": 166.0810099947396,
+                "top": 0,
+                "width": 646.396633350868,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "service-details",
+            "width": 320
+        },
+        {
+            "source": "gallery/hero.webp",
+            "position": "40% 0%",
+            "visibleCrop": {
+                "left": 212.093023255814,
+                "top": 0,
+                "width": 669.767441860465,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "fabric-gallery",
+            "width": 320
+        },
+        {
+            "source": "gallery/pairing-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1914335664335
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 320
+        },
+        {
+            "source": "gallery/pairing-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1914335664335
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 320
+        },
+        {
+            "source": "blog/featured.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 168,
+                "top": 0,
+                "width": 864,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 320
+        },
+        {
+            "source": "blog/article-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.988199042811175,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 320
+        },
+        {
+            "source": "blog/article-3.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.988199042811175,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 320
+        },
+        {
+            "source": "blog/article-4.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.988199042811175,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 320
+        },
+        {
+            "source": "blog/article-6.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.988199042811175,
+                "top": 0,
+                "width": 1080.0236019143777,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "blog",
+            "width": 320
+        },
+        {
+            "source": "blog-details/support.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog-details",
+            "width": 320
+        },
+        {
+            "source": "contact/hero.webp",
+            "position": "60% 0%",
+            "visibleCrop": {
+                "left": 332.1620199894792,
+                "top": 0,
+                "width": 646.396633350868,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "contact",
+            "width": 320
+        },
+        {
+            "source": "home-hero-custom-tailoring.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1100,
+                "height": 1367.0520231213873
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/suit.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 119.96207732013067,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/kids.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 119.96207732013067,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/alteration.webp",
+            "position": "50% 40%",
+            "visibleCrop": {
+                "left": 59.98103866006534,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.994864772338246,
+                "top": 0,
+                "width": 1170.0102704553235,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/kurti.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170.0102704553235,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/festive.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.994864772338246,
+                "top": 0,
+                "width": 1170.0102704553235,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/custom-suit.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170.0102704553235,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/evening.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.994864772338246,
+                "top": 0,
+                "width": 1170.0102704553235,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-1/fitting.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 164.59459459459458,
+                "top": 0,
+                "width": 870.8108108108108,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 390
+        },
+        {
+            "source": "home-2/hero.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 152.5,
+                "top": 0,
+                "width": 895,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 390
+        },
+        {
+            "source": "home-2/occasion.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 66,
+                "top": 0,
+                "width": 1068,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 390
+        },
+        {
+            "source": "home-2/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 66,
+                "top": 0,
+                "width": 1068,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 390
+        },
+        {
+            "source": "home-2/measurements.webp",
+            "position": "35% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 390
+        },
+        {
+            "source": "home-2/fabric-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 775.2808988764044
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 390
+        },
+        {
+            "source": "home-2/studio.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 139.71428571428572,
+                "top": 0,
+                "width": 920.5714285714286,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 390
+        },
+        {
+            "source": "home-2/journey-workshop.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1024,
+                "height": 972.5139664804469
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 390
+        },
+        {
+            "source": "about/hero.webp",
+            "position": "65% 0%",
+            "visibleCrop": {
+                "left": 249.41860465116284,
+                "top": 0,
+                "width": 816.2790697674418,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 390
+        },
+        {
+            "source": "about/story.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 164.59459459459458,
+                "top": 0,
+                "width": 870.8108108108108,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 390
+        },
+        {
+            "source": "about/mira.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.99057246111147,
+                "top": 0,
+                "width": 1080.018855077777,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 390
+        },
+        {
+            "source": "about/anaya.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.99057246111147,
+                "top": 0,
+                "width": 1080.018855077777,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 390
+        },
+        {
+            "source": "about/leena.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.99057246111147,
+                "top": 0,
+                "width": 1080.018855077777,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 390
+        },
+        {
+            "source": "about/promise.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 164.59459459459458,
+                "top": 0,
+                "width": 870.8108108108108,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 390
+        },
+        {
+            "source": "services/kids.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.98103866006534,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 390
+        },
+        {
+            "source": "services/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.98103866006534,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 390
+        },
+        {
+            "source": "services/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 13.125,
+                "top": 0,
+                "width": 1173.75,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 390
+        },
+        {
+            "source": "services/pattern.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 13.125,
+                "top": 0,
+                "width": 1173.75,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 390
+        },
+        {
+            "source": "service-details/hero.webp",
+            "position": "30% 0%",
+            "visibleCrop": {
+                "left": 115.11627906976746,
+                "top": 0,
+                "width": 816.2790697674418,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "service-details",
+            "width": 390
+        },
+        {
+            "source": "gallery/hero.webp",
+            "position": "40% 0%",
+            "visibleCrop": {
+                "left": 153.4883720930233,
+                "top": 0,
+                "width": 816.2790697674418,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "fabric-gallery",
+            "width": 390
+        },
+        {
+            "source": "gallery/pairing-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1748595505618
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 390
+        },
+        {
+            "source": "gallery/pairing-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1748595505618
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 390
+        },
+        {
+            "source": "blog/featured.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 63,
+                "top": 0,
+                "width": 1074,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 390
+        },
+        {
+            "source": "blog/article-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.98103866006534,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 390
+        },
+        {
+            "source": "blog/article-3.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.98103866006534,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 390
+        },
+        {
+            "source": "blog/article-4.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.98103866006534,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 390
+        },
+        {
+            "source": "blog/article-6.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 59.98103866006534,
+                "top": 0,
+                "width": 1080.0379226798693,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "blog",
+            "width": 390
+        },
+        {
+            "source": "blog-details/support.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog-details",
+            "width": 390
+        },
+        {
+            "source": "contact/hero.webp",
+            "position": "60% 0%",
+            "visibleCrop": {
+                "left": 230.23255813953492,
+                "top": 0,
+                "width": 816.2790697674418,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "contact",
+            "width": 390
+        },
+        {
+            "source": "home-hero-custom-tailoring.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 34.375,
+                "top": 0,
+                "width": 1031.25,
+                "height": 1375
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/suit.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 449.9774198404335,
+                "top": 0,
+                "width": 750.0225801595665,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/kids.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 449.9774198404335,
+                "top": 0,
+                "width": 750.0225801595665,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/alteration.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 224.98870992021676,
+                "top": 0,
+                "width": 750.0225801595665,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.970938765924984,
+                "top": 0,
+                "width": 1170.05812246815,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/kurti.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170.05812246815,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/festive.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/custom-suit.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/evening.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-1/fitting.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 385.9337525118299,
+                "top": 0,
+                "width": 428.1324949763402,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 768
+        },
+        {
+            "source": "home-2/hero.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 68.85245901639348,
+                "top": 0,
+                "width": 1062.295081967213,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 768
+        },
+        {
+            "source": "home-2/occasion.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 81,
+                "top": 0,
+                "width": 1038,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 768
+        },
+        {
+            "source": "home-2/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 81,
+                "top": 0,
+                "width": 1038,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 768
+        },
+        {
+            "source": "home-2/measurements.webp",
+            "position": "35% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 768
+        },
+        {
+            "source": "home-2/fabric-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 799.9721797190151
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 768
+        },
+        {
+            "source": "home-2/studio.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 219.453125,
+                "top": 0,
+                "width": 761.09375,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 768
+        },
+        {
+            "source": "home-2/journey-workshop.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 93.63274502440856,
+                "top": 0,
+                "width": 836.7345099511829,
+                "height": 1536
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 768
+        },
+        {
+            "source": "about/hero.webp",
+            "position": "65% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 765.625
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 768
+        },
+        {
+            "source": "about/story.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 272.0013242840589,
+                "top": 0,
+                "width": 655.9973514318822,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 768
+        },
+        {
+            "source": "about/mira.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99387217354,
+                "top": 0,
+                "width": 800.01225565292,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 768
+        },
+        {
+            "source": "about/anaya.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.9908088235294,
+                "top": 0,
+                "width": 800.0183823529412,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 768
+        },
+        {
+            "source": "about/leena.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.9908088235294,
+                "top": 0,
+                "width": 800.0183823529412,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 768
+        },
+        {
+            "source": "about/promise.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 213,
+                "top": 0,
+                "width": 774,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 768
+        },
+        {
+            "source": "services/kids.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 768
+        },
+        {
+            "source": "services/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 768
+        },
+        {
+            "source": "services/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 876.0806916426512
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 768
+        },
+        {
+            "source": "services/pattern.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 876.0806916426512
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 768
+        },
+        {
+            "source": "service-details/hero.webp",
+            "position": "30% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 765.625
+            },
+            "faceChecked": true,
+            "page": "service-details",
+            "width": 768
+        },
+        {
+            "source": "gallery/hero.webp",
+            "position": "40% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 765.625
+            },
+            "faceChecked": true,
+            "page": "fabric-gallery",
+            "width": 768
+        },
+        {
+            "source": "gallery/pairing-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1776315789474
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 768
+        },
+        {
+            "source": "gallery/pairing-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1776315789474
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 768
+        },
+        {
+            "source": "blog/featured.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.6875,
+                "top": 0,
+                "width": 800.625,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 768
+        },
+        {
+            "source": "blog/article-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 768
+        },
+        {
+            "source": "blog/article-3.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 768
+        },
+        {
+            "source": "blog/article-4.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 768
+        },
+        {
+            "source": "blog/article-6.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "blog",
+            "width": 768
+        },
+        {
+            "source": "blog-details/support.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog-details",
+            "width": 768
+        },
+        {
+            "source": "contact/hero.webp",
+            "position": "60% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 765.625
+            },
+            "faceChecked": true,
+            "page": "contact",
+            "width": 768
+        },
+        {
+            "source": "home-hero-custom-tailoring.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1100,
+                "height": 1233.6448598130842
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/suit.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 449.9723604201216,
+                "top": 0,
+                "width": 750.0276395798784,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/kids.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 449.9723604201216,
+                "top": 0,
+                "width": 750.0276395798784,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/alteration.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 224.9861802100608,
+                "top": 0,
+                "width": 750.0276395798784,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.977655396560294,
+                "top": 0,
+                "width": 1170.0446892068794,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/kurti.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170.0446892068794,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/festive.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.951729686243
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/custom-suit.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.951729686243
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/evening.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9678215166791
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-1/fitting.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 313.02123075541994,
+                "top": 0,
+                "width": 573.9575384891601,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 992
+        },
+        {
+            "source": "home-2/hero.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 788.7931034482759
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 992
+        },
+        {
+            "source": "home-2/occasion.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 292.258064516129,
+                "top": 0,
+                "width": 615.483870967742,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 992
+        },
+        {
+            "source": "home-2/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 292.258064516129,
+                "top": 0,
+                "width": 615.483870967742,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 992
+        },
+        {
+            "source": "home-2/measurements.webp",
+            "position": "35% 0%",
+            "visibleCrop": {
+                "left": 135.24,
+                "top": 0,
+                "width": 813.5999999999999,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 992
+        },
+        {
+            "source": "home-2/fabric-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 799.9782478655718
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 992
+        },
+        {
+            "source": "home-2/studio.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 168.50625000000002,
+                "top": 0,
+                "width": 862.9875,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 992
+        },
+        {
+            "source": "home-2/journey-workshop.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1024,
+                "height": 1357.3514675558285
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 992
+        },
+        {
+            "source": "about/hero.webp",
+            "position": "65% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 592.741935483871
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 992
+        },
+        {
+            "source": "about/story.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 151.0427638508532,
+                "top": 0,
+                "width": 897.9144722982936,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 992
+        },
+        {
+            "source": "about/mira.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99522148420704,
+                "top": 0,
+                "width": 800.0095570315859,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 992
+        },
+        {
+            "source": "about/anaya.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99283256880733,
+                "top": 0,
+                "width": 800.0143348623853,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 992
+        },
+        {
+            "source": "about/leena.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99522148420704,
+                "top": 0,
+                "width": 800.0095570315859,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 992
+        },
+        {
+            "source": "about/promise.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 145.90909090909088,
+                "top": 0,
+                "width": 908.1818181818182,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 992
+        },
+        {
+            "source": "services/kids.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9678215166791
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 992
+        },
+        {
+            "source": "services/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.951729686243
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 992
+        },
+        {
+            "source": "services/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 784.1788478073947
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 992
+        },
+        {
+            "source": "services/pattern.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 784.1788478073947
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 992
+        },
+        {
+            "source": "service-details/hero.webp",
+            "position": "30% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 592.741935483871
+            },
+            "faceChecked": true,
+            "page": "service-details",
+            "width": 992
+        },
+        {
+            "source": "gallery/hero.webp",
+            "position": "40% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 592.741935483871
+            },
+            "faceChecked": true,
+            "page": "fabric-gallery",
+            "width": 992
+        },
+        {
+            "source": "gallery/pairing-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1732062780269
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 992
+        },
+        {
+            "source": "gallery/pairing-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1732062780269
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 992
+        },
+        {
+            "source": "blog/featured.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 126.546875,
+                "top": 0,
+                "width": 946.90625,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 992
+        },
+        {
+            "source": "blog/article-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.951729686243
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 992
+        },
+        {
+            "source": "blog/article-3.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9678215166791
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 992
+        },
+        {
+            "source": "blog/article-4.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.951729686243
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 992
+        },
+        {
+            "source": "blog/article-6.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9678215166791
+            },
+            "faceChecked": true,
+            "page": "blog",
+            "width": 992
+        },
+        {
+            "source": "blog-details/support.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 802.6755852842809
+            },
+            "faceChecked": false,
+            "page": "blog-details",
+            "width": 992
+        },
+        {
+            "source": "contact/hero.webp",
+            "position": "60% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 592.741935483871
+            },
+            "faceChecked": true,
+            "page": "contact",
+            "width": 992
+        },
+        {
+            "source": "home-hero-custom-tailoring.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1100,
+                "height": 1056.159420289855
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/suit.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 450,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/kids.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 450,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/alteration.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 225,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.995320461714414,
+                "top": 0,
+                "width": 1170.0093590765712,
+                "height": 900.0000000000001
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/kurti.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170.0093590765712,
+                "height": 900.0000000000001
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/festive.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/custom-suit.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/evening.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-1/fitting.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.75170735341595,
+                "top": 0,
+                "width": 812.4965852931681,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1280
+        },
+        {
+            "source": "home-2/hero.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 610
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1280
+        },
+        {
+            "source": "home-2/occasion.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.5483870967742,
+                "top": 0,
+                "width": 812.9032258064516,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1280
+        },
+        {
+            "source": "home-2/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.5483870967742,
+                "top": 0,
+                "width": 812.9032258064516,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1280
+        },
+        {
+            "source": "home-2/measurements.webp",
+            "position": "35% 0%",
+            "visibleCrop": {
+                "left": 142.39802282791737,
+                "top": 0,
+                "width": 793.1485062059503,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1280
+        },
+        {
+            "source": "home-2/fabric-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 800
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1280
+        },
+        {
+            "source": "home-2/studio.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 32.5078125,
+                "top": 0,
+                "width": 1134.984375,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1280
+        },
+        {
+            "source": "home-2/journey-workshop.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1024,
+                "height": 857.7085320614732
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1280
+        },
+        {
+            "source": "about/hero.webp",
+            "position": "65% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 459.375
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 1280
+        },
+        {
+            "source": "about/story.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 19.090909090909122,
+                "top": 0,
+                "width": 1161.8181818181818,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1280
+        },
+        {
+            "source": "about/mira.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99089419049352,
+                "top": 0,
+                "width": 800.018211619013,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1280
+        },
+        {
+            "source": "about/anaya.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99089419049352,
+                "top": 0,
+                "width": 800.018211619013,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1280
+        },
+        {
+            "source": "about/leena.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.98907342657344,
+                "top": 0,
+                "width": 800.0218531468531,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1280
+        },
+        {
+            "source": "about/promise.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 19.090909090909122,
+                "top": 0,
+                "width": 1161.8181818181818,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 1280
+        },
+        {
+            "source": "services/kids.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1280
+        },
+        {
+            "source": "services/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1280
+        },
+        {
+            "source": "services/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 593.75
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1280
+        },
+        {
+            "source": "services/pattern.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 593.75
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1280
+        },
+        {
+            "source": "service-details/hero.webp",
+            "position": "30% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 459.375
+            },
+            "faceChecked": true,
+            "page": "service-details",
+            "width": 1280
+        },
+        {
+            "source": "gallery/hero.webp",
+            "position": "40% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 459.375
+            },
+            "faceChecked": true,
+            "page": "fabric-gallery",
+            "width": 1280
+        },
+        {
+            "source": "gallery/pairing-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1623711340206
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 1280
+        },
+        {
+            "source": "gallery/pairing-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1623711340206
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 1280
+        },
+        {
+            "source": "blog/featured.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 868.4289878379736
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1280
+        },
+        {
+            "source": "blog/article-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1280
+        },
+        {
+            "source": "blog/article-3.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1280
+        },
+        {
+            "source": "blog/article-4.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1280
+        },
+        {
+            "source": "blog/article-6.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": true,
+            "page": "blog",
+            "width": 1280
+        },
+        {
+            "source": "blog-details/support.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 631.578947368421
+            },
+            "faceChecked": false,
+            "page": "blog-details",
+            "width": 1280
+        },
+        {
+            "source": "contact/hero.webp",
+            "position": "60% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 459.375
+            },
+            "faceChecked": true,
+            "page": "contact",
+            "width": 1280
+        },
+        {
+            "source": "home-hero-custom-tailoring.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1100,
+                "height": 1056.159420289855
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/suit.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 450,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/kids.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 450,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/alteration.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 225,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.995320461714414,
+                "top": 0,
+                "width": 1170.0093590765712,
+                "height": 900.0000000000001
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/kurti.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170.0093590765712,
+                "height": 900.0000000000001
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/festive.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/custom-suit.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/evening.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-1/fitting.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.99369586259962,
+                "top": 0,
+                "width": 812.0126082748008,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "source": "home-2/hero.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 610
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1440
+        },
+        {
+            "source": "home-2/occasion.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.5483870967742,
+                "top": 0,
+                "width": 812.9032258064516,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1440
+        },
+        {
+            "source": "home-2/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.5483870967742,
+                "top": 0,
+                "width": 812.9032258064516,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1440
+        },
+        {
+            "source": "home-2/measurements.webp",
+            "position": "35% 0%",
+            "visibleCrop": {
+                "left": 142.39802282791737,
+                "top": 0,
+                "width": 793.1485062059503,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1440
+        },
+        {
+            "source": "home-2/fabric-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 800
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1440
+        },
+        {
+            "source": "home-2/studio.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 32.5078125,
+                "top": 0,
+                "width": 1134.984375,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1440
+        },
+        {
+            "source": "home-2/journey-workshop.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1024,
+                "height": 856.894541600424
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1440
+        },
+        {
+            "source": "about/hero.webp",
+            "position": "65% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 408.33333333333337
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 1440
+        },
+        {
+            "source": "about/story.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 19.090909090909122,
+                "top": 0,
+                "width": 1161.8181818181818,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1440
+        },
+        {
+            "source": "about/mira.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99089419049352,
+                "top": 0,
+                "width": 800.018211619013,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1440
+        },
+        {
+            "source": "about/anaya.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99089419049352,
+                "top": 0,
+                "width": 800.018211619013,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1440
+        },
+        {
+            "source": "about/leena.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.98907342657344,
+                "top": 0,
+                "width": 800.0218531468531,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1440
+        },
+        {
+            "source": "about/promise.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 19.090909090909122,
+                "top": 0,
+                "width": 1161.8181818181818,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 1440
+        },
+        {
+            "source": "services/kids.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1440
+        },
+        {
+            "source": "services/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1440
+        },
+        {
+            "source": "services/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 593.75
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1440
+        },
+        {
+            "source": "services/pattern.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 593.75
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1440
+        },
+        {
+            "source": "service-details/hero.webp",
+            "position": "30% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 408.33333333333337
+            },
+            "faceChecked": true,
+            "page": "service-details",
+            "width": 1440
+        },
+        {
+            "source": "gallery/hero.webp",
+            "position": "40% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 408.33333333333337
+            },
+            "faceChecked": true,
+            "page": "fabric-gallery",
+            "width": 1440
+        },
+        {
+            "source": "gallery/pairing-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1623711340206
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 1440
+        },
+        {
+            "source": "gallery/pairing-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1623711340206
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 1440
+        },
+        {
+            "source": "blog/featured.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 868.4289878379736
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1440
+        },
+        {
+            "source": "blog/article-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1440
+        },
+        {
+            "source": "blog/article-3.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1440
+        },
+        {
+            "source": "blog/article-4.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1440
+        },
+        {
+            "source": "blog/article-6.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": true,
+            "page": "blog",
+            "width": 1440
+        },
+        {
+            "source": "blog-details/support.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 631.578947368421
+            },
+            "faceChecked": false,
+            "page": "blog-details",
+            "width": 1440
+        },
+        {
+            "source": "contact/hero.webp",
+            "position": "60% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 408.33333333333337
+            },
+            "faceChecked": true,
+            "page": "contact",
+            "width": 1440
+        },
+        {
+            "source": "home-hero-custom-tailoring.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1100,
+                "height": 1056.159420289855
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/suit.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 450,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/kids.webp",
+            "position": "100% 0%",
+            "visibleCrop": {
+                "left": 450,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/alteration.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 225,
+                "top": 0,
+                "width": 750,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 14.995320461714414,
+                "top": 0,
+                "width": 1170.0093590765712,
+                "height": 900.0000000000001
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/kurti.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1170.0093590765712,
+                "height": 900.0000000000001
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/festive.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/custom-suit.webp",
+            "position": "0% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/evening.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-1/fitting.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.99369586259962,
+                "top": 0,
+                "width": 812.0126082748008,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "index",
+            "width": 1920
+        },
+        {
+            "source": "home-2/hero.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 610
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1920
+        },
+        {
+            "source": "home-2/occasion.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.5483870967742,
+                "top": 0,
+                "width": 812.9032258064516,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1920
+        },
+        {
+            "source": "home-2/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 193.5483870967742,
+                "top": 0,
+                "width": 812.9032258064516,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1920
+        },
+        {
+            "source": "home-2/measurements.webp",
+            "position": "35% 0%",
+            "visibleCrop": {
+                "left": 142.39802282791737,
+                "top": 0,
+                "width": 793.1485062059503,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1920
+        },
+        {
+            "source": "home-2/fabric-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 800
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1920
+        },
+        {
+            "source": "home-2/studio.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 32.5078125,
+                "top": 0,
+                "width": 1134.984375,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "home-2",
+            "width": 1920
+        },
+        {
+            "source": "home-2/journey-workshop.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1024,
+                "height": 856.894541600424
+            },
+            "faceChecked": true,
+            "page": "home-2",
+            "width": 1920
+        },
+        {
+            "source": "about/hero.webp",
+            "position": "65% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 383.994140625
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 1920
+        },
+        {
+            "source": "about/story.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 19.090909090909122,
+                "top": 0,
+                "width": 1161.8181818181818,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1920
+        },
+        {
+            "source": "about/mira.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99089419049352,
+                "top": 0,
+                "width": 800.018211619013,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1920
+        },
+        {
+            "source": "about/anaya.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.99089419049352,
+                "top": 0,
+                "width": 800.018211619013,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1920
+        },
+        {
+            "source": "about/leena.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 199.98907342657344,
+                "top": 0,
+                "width": 800.0218531468531,
+                "height": 900
+            },
+            "faceChecked": false,
+            "page": "about",
+            "width": 1920
+        },
+        {
+            "source": "about/promise.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 19.090909090909122,
+                "top": 0,
+                "width": 1161.8181818181818,
+                "height": 900
+            },
+            "faceChecked": true,
+            "page": "about",
+            "width": 1920
+        },
+        {
+            "source": "services/kids.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1920
+        },
+        {
+            "source": "services/alterations.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1920
+        },
+        {
+            "source": "services/bridal.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 593.75
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1920
+        },
+        {
+            "source": "services/pattern.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 593.75
+            },
+            "faceChecked": false,
+            "page": "services",
+            "width": 1920
+        },
+        {
+            "source": "service-details/hero.webp",
+            "position": "30% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 383.994140625
+            },
+            "faceChecked": true,
+            "page": "service-details",
+            "width": 1920
+        },
+        {
+            "source": "gallery/hero.webp",
+            "position": "40% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 383.994140625
+            },
+            "faceChecked": true,
+            "page": "fabric-gallery",
+            "width": 1920
+        },
+        {
+            "source": "gallery/pairing-1.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1623711340206
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 1920
+        },
+        {
+            "source": "gallery/pairing-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 774.1623711340206
+            },
+            "faceChecked": false,
+            "page": "fabric-gallery",
+            "width": 1920
+        },
+        {
+            "source": "blog/featured.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 868.4289878379736
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1920
+        },
+        {
+            "source": "blog/article-2.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1920
+        },
+        {
+            "source": "blog/article-3.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1920
+        },
+        {
+            "source": "blog/article-4.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": false,
+            "page": "blog",
+            "width": 1920
+        },
+        {
+            "source": "blog/article-6.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 899.9999999999999
+            },
+            "faceChecked": true,
+            "page": "blog",
+            "width": 1920
+        },
+        {
+            "source": "blog-details/support.webp",
+            "position": "50% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 631.578947368421
+            },
+            "faceChecked": false,
+            "page": "blog-details",
+            "width": 1920
+        },
+        {
+            "source": "contact/hero.webp",
+            "position": "60% 0%",
+            "visibleCrop": {
+                "left": 0,
+                "top": 0,
+                "width": 1200,
+                "height": 383.994140625
+            },
+            "faceChecked": true,
+            "page": "contact",
+            "width": 1920
+        }
+    ],
+    "errors": []
+}

@@ -1,0 +1,73 @@
+.docs-header {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border);
+}
+.docs-header > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.docs-header a:last-child {
+    font-size: 13px;
+}
+.docs-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 65px;
+    padding-block: 60px;
+}
+.docs-nav {
+    position: sticky;
+    top: 20px;
+    max-height: 90vh;
+    overflow: auto;
+    align-self: start;
+}
+.docs-nav a {
+    display: block;
+    font-size: 12px;
+    padding: 7px 0;
+    color: var(--muted);
+}
+.docs-layout main {
+    min-width: 0;
+}
+.docs-layout section {
+    padding-block: 30px;
+    border-bottom: 1px solid var(--border);
+    font-size: 15px;
+    color: var(--muted);
+}
+.docs-layout h2 {
+    font-size: 28px;
+}
+.docs-layout code {
+    color: var(--primary);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    background: var(--alt);
+    padding: 2px 5px;
+}
+.docs-layout li {
+    margin-bottom: 10px;
+}
+@media (max-width: 767px) {
+    .docs-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-inline: 16px;
+    }
+    .docs-nav {
+        position: static;
+        max-height: 230px;
+        padding: 20px;
+        background: var(--alt);
+    }
+    .docs-header .brand {
+        font-size: 17px;
+    }
+    .docs-header .container {
+        padding-inline: 16px;
+    }
+}

@@ -1,0 +1,252 @@
+{
+    "browser": "Microsoft Edge",
+    "checks": [
+        {
+            "page": "404",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "index",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "home-2",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "about",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "services",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "service-details",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "pricing",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "blog",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "blog-details",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "contact",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "coming-soon",
+            "width": 390,
+            "theme": "light"
+        },
+        {
+            "page": "404",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "index",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "home-2",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "about",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "services",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "service-details",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "pricing",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "blog",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "blog-details",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "contact",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "coming-soon",
+            "width": 1440,
+            "theme": "light"
+        },
+        {
+            "page": "404",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "index",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "home-2",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "about",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "services",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "service-details",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "pricing",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "blog",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "blog-details",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "contact",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "coming-soon",
+            "width": 390,
+            "theme": "dark"
+        },
+        {
+            "page": "404",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "index",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "home-2",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "about",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "services",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "service-details",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "pricing",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "blog",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "blog-details",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "contact",
+            "width": 1440,
+            "theme": "dark"
+        },
+        {
+            "page": "coming-soon",
+            "width": 1440,
+            "theme": "dark"
+        }
+    ],
+    "errors": [],
+    "functional": [
+        "Mobile navigation and Escape",
+        "Filters and modal preview",
+        "Required field validation",
+        "Newsletter demo success"
+    ]
+}

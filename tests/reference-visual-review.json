@@ -1,0 +1,314 @@
+[
+    {
+        "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/index.html",
+        "views": [
+            {
+                "width": 390,
+                "title": "Local Farm and CSA | Pure Fields - Organic Produce",
+                "heading": "Weekly fresh produce from\nlocal farms to your table",
+                "headingSize": "28px",
+                "sections": 7,
+                "navigation": [],
+                "footerColumns": 1,
+                "overflow": false
+            },
+            {
+                "width": 768,
+                "title": "Local Farm and CSA | Pure Fields - Organic Produce",
+                "heading": "Weekly fresh produce from\nlocal farms to your table",
+                "headingSize": "30px",
+                "sections": 7,
+                "navigation": [],
+                "footerColumns": 1,
+                "overflow": false
+            },
+            {
+                "width": 1440,
+                "title": "Local Farm and CSA | Pure Fields - Organic Produce",
+                "heading": "Weekly fresh produce from\nlocal farms to your table",
+                "headingSize": "60px",
+                "sections": 7,
+                "navigation": [],
+                "footerColumns": 1,
+                "overflow": false
+            }
+        ]
+    },
+    {
+        "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/index.html",
+        "views": [
+            {
+                "width": 390,
+                "title": "IMPERIA Events | Luxury Event Planning & Styling Studio",
+                "heading": "Crafting Unforgettable Luxury Events",
+                "headingSize": "35.2px",
+                "sections": 9,
+                "navigation": [
+                    "Home page-1",
+                    "Home page-2",
+                    "About",
+                    "Services",
+                    "Pricing",
+                    "Contact",
+                    "Client Dashboard",
+                    "Admin Dashboard",
+                    "Login",
+                    "Book Now"
+                ],
+                "footerColumns": 3,
+                "overflow": false
+            },
+            {
+                "width": 768,
+                "title": "IMPERIA Events | Luxury Event Planning & Styling Studio",
+                "heading": "Crafting Unforgettable Luxury Events",
+                "headingSize": "46.08px",
+                "sections": 9,
+                "navigation": [
+                    "Home page-1",
+                    "Home page-2",
+                    "About",
+                    "Services",
+                    "Pricing",
+                    "Contact",
+                    "Client Dashboard",
+                    "Admin Dashboard",
+                    "Login",
+                    "Book Now"
+                ],
+                "footerColumns": 3,
+                "overflow": false
+            },
+            {
+                "width": 1440,
+                "title": "IMPERIA Events | Luxury Event Planning & Styling Studio",
+                "heading": "Crafting Unforgettable Luxury Events",
+                "headingSize": "80px",
+                "sections": 9,
+                "navigation": [
+                    "",
+                    "",
+                    "About",
+                    "Services",
+                    "Pricing",
+                    "Contact",
+                    "",
+                    "",
+                    "Login",
+                    "Book Now"
+                ],
+                "footerColumns": 3,
+                "overflow": false
+            }
+        ]
+    },
+    {
+        "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/index.html",
+        "views": [
+            {
+                "width": 390,
+                "title": "Local Indie Bookstore",
+                "heading": "Explore Stories From Independent Bookshops",
+                "headingSize": "32px",
+                "sections": 8,
+                "navigation": [
+                    "\nHome \n",
+                    "Home Page 1",
+                    "Home Page 2",
+                    "Book Services",
+                    "Book Blog",
+                    "About Bookshop",
+                    "Contact",
+                    "\nDashboard \n",
+                    "Admin Dashboard",
+                    "User Dashboard",
+                    "Login"
+                ],
+                "footerColumns": 2,
+                "overflow": false
+            },
+            {
+                "width": 768,
+                "title": "Local Indie Bookstore",
+                "heading": "Explore Stories From Independent Bookshops",
+                "headingSize": "38px",
+                "sections": 8,
+                "navigation": [
+                    "\nHome \n",
+                    "Home Page 1",
+                    "Home Page 2",
+                    "Book Services",
+                    "Book Blog",
+                    "About Bookshop",
+                    "Contact",
+                    "\nDashboard \n",
+                    "Admin Dashboard",
+                    "User Dashboard",
+                    "Login"
+                ],
+                "footerColumns": 2,
+                "overflow": false
+            },
+            {
+                "width": 1440,
+                "title": "Local Indie Bookstore",
+                "heading": "Explore Stories From Independent Bookshops",
+                "headingSize": "48px",
+                "sections": 8,
+                "navigation": [
+                    "Home ",
+                    "",
+                    "",
+                    "Book Services",
+                    "Book Blog",
+                    "About Bookshop",
+                    "Contact",
+                    "Dashboard ",
+                    "",
+                    "",
+                    "Login"
+                ],
+                "footerColumns": 2,
+                "overflow": false
+            }
+        ]
+    },
+    {
+        "url": "https://teknrit-maker.github.io/FoodTruck/Pages/menu.html",
+        "views": [
+            {
+                "width": 390,
+                "title": "Food Truck",
+                "heading": "Explore Our Delicious Menu",
+                "headingSize": "28px",
+                "sections": 5,
+                "navigation": [
+                    "Home ",
+                    "",
+                    "",
+                    "Menu",
+                    "About",
+                    "Blog",
+                    "Truck Schedule",
+                    "Catering",
+                    "Book Our Truck",
+                    "Login"
+                ],
+                "footerColumns": 1,
+                "overflow": false
+            },
+            {
+                "width": 768,
+                "title": "Food Truck",
+                "heading": "Explore Our Delicious Menu",
+                "headingSize": "36px",
+                "sections": 5,
+                "navigation": [
+                    "Home ",
+                    "",
+                    "",
+                    "Menu",
+                    "About",
+                    "Blog",
+                    "Truck Schedule",
+                    "Catering",
+                    "Book Our Truck",
+                    "Login"
+                ],
+                "footerColumns": 1,
+                "overflow": false
+            },
+            {
+                "width": 1440,
+                "title": "Food Truck",
+                "heading": "Explore Our Delicious Menu",
+                "headingSize": "50px",
+                "sections": 5,
+                "navigation": [
+                    "Home ",
+                    "",
+                    "",
+                    "Menu",
+                    "About",
+                    "Blog",
+                    "Truck Schedule",
+                    "Catering",
+                    "Book Our Truck"
+                ],
+                "footerColumns": 1,
+                "overflow": false
+            }
+        ]
+    },
+    {
+        "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/",
+        "views": [
+            {
+                "width": 390,
+                "title": "Boutique Yarn - Premium Craft Supplies",
+                "heading": "Design-led yarns for modern makers.",
+                "headingSize": "41.6px",
+                "sections": 8,
+                "navigation": [
+                    "Boutique Yarn\n\nCraft Supply Studio",
+                    "Home Page 1General",
+                    "Home Page 2Niche",
+                    "\n                  About Us\n                  \n                ",
+                    "\n                  Products\n                  \n                ",
+                    "\n                  Blog\n                  \n                ",
+                    "\n                  Contact\n                  \n                ",
+                    "Customer DashboardLibrary",
+                    "Admin DashboardManage",
+                    "\n                \n                  \n                \n                \n              ",
+                    "Login"
+                ],
+                "footerColumns": 1,
+                "overflow": false
+            },
+            {
+                "width": 768,
+                "title": "Boutique Yarn - Premium Craft Supplies",
+                "heading": "Design-led yarns for modern makers.",
+                "headingSize": "48.192px",
+                "sections": 8,
+                "navigation": [
+                    "Boutique Yarn\n\nCraft Supply Studio",
+                    "Home Page 1General",
+                    "Home Page 2Niche",
+                    "\n                  About Us\n                  \n                ",
+                    "\n                  Products\n                  \n                ",
+                    "\n                  Blog\n                  \n                ",
+                    "\n                  Contact\n                  \n                ",
+                    "Customer DashboardLibrary",
+                    "Admin DashboardManage",
+                    "\n                \n                  \n                \n                \n              ",
+                    "Login"
+                ],
+                "footerColumns": 1,
+                "overflow": false
+            },
+            {
+                "width": 1440,
+                "title": "Boutique Yarn - Premium Craft Supplies",
+                "heading": "Design-led yarns for modern makers.",
+                "headingSize": "60.96px",
+                "sections": 8,
+                "navigation": [
+                    "Boutique Yarn\n\nCraft Supply Studio",
+                    "Home Page 1\nGeneral",
+                    "Home Page 2\nNiche",
+                    "About Us",
+                    "Products",
+                    "Blog",
+                    "Contact",
+                    "Customer Dashboard\nLibrary",
+                    "Admin Dashboard\nManage",
+                    "",
+                    "Login"
+                ],
+                "footerColumns": 1,
+                "overflow": false
+            }
+        ]
+    }
+]

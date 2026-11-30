@@ -1,0 +1,248 @@
+{
+    "checks": [
+        {
+            "page": "404",
+            "width": 320,
+            "icons": 15
+        },
+        {
+            "page": "index",
+            "width": 320,
+            "icons": 50
+        },
+        {
+            "page": "home-2",
+            "width": 320,
+            "icons": 39
+        },
+        {
+            "page": "about",
+            "width": 320,
+            "icons": 14
+        },
+        {
+            "page": "services",
+            "width": 320,
+            "icons": 23
+        },
+        {
+            "page": "service-details",
+            "width": 320,
+            "icons": 21
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 320,
+            "icons": 30
+        },
+        {
+            "page": "pricing",
+            "width": 320,
+            "icons": 18
+        },
+        {
+            "page": "blog",
+            "width": 320,
+            "icons": 22
+        },
+        {
+            "page": "blog-details",
+            "width": 320,
+            "icons": 19
+        },
+        {
+            "page": "contact",
+            "width": 320,
+            "icons": 21
+        },
+        {
+            "page": "coming-soon",
+            "width": 320,
+            "icons": 15
+        },
+        {
+            "page": "404",
+            "width": 390,
+            "icons": 15
+        },
+        {
+            "page": "index",
+            "width": 390,
+            "icons": 50
+        },
+        {
+            "page": "home-2",
+            "width": 390,
+            "icons": 39
+        },
+        {
+            "page": "about",
+            "width": 390,
+            "icons": 14
+        },
+        {
+            "page": "services",
+            "width": 390,
+            "icons": 23
+        },
+        {
+            "page": "service-details",
+            "width": 390,
+            "icons": 21
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 390,
+            "icons": 30
+        },
+        {
+            "page": "pricing",
+            "width": 390,
+            "icons": 18
+        },
+        {
+            "page": "blog",
+            "width": 390,
+            "icons": 22
+        },
+        {
+            "page": "blog-details",
+            "width": 390,
+            "icons": 19
+        },
+        {
+            "page": "contact",
+            "width": 390,
+            "icons": 21
+        },
+        {
+            "page": "coming-soon",
+            "width": 390,
+            "icons": 15
+        },
+        {
+            "page": "404",
+            "width": 768,
+            "icons": 15
+        },
+        {
+            "page": "index",
+            "width": 768,
+            "icons": 50
+        },
+        {
+            "page": "home-2",
+            "width": 768,
+            "icons": 39
+        },
+        {
+            "page": "about",
+            "width": 768,
+            "icons": 14
+        },
+        {
+            "page": "services",
+            "width": 768,
+            "icons": 23
+        },
+        {
+            "page": "service-details",
+            "width": 768,
+            "icons": 21
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 768,
+            "icons": 30
+        },
+        {
+            "page": "pricing",
+            "width": 768,
+            "icons": 18
+        },
+        {
+            "page": "blog",
+            "width": 768,
+            "icons": 22
+        },
+        {
+            "page": "blog-details",
+            "width": 768,
+            "icons": 19
+        },
+        {
+            "page": "contact",
+            "width": 768,
+            "icons": 21
+        },
+        {
+            "page": "coming-soon",
+            "width": 768,
+            "icons": 15
+        },
+        {
+            "page": "404",
+            "width": 1440,
+            "icons": 15
+        },
+        {
+            "page": "index",
+            "width": 1440,
+            "icons": 50
+        },
+        {
+            "page": "home-2",
+            "width": 1440,
+            "icons": 39
+        },
+        {
+            "page": "about",
+            "width": 1440,
+            "icons": 14
+        },
+        {
+            "page": "services",
+            "width": 1440,
+            "icons": 23
+        },
+        {
+            "page": "service-details",
+            "width": 1440,
+            "icons": 21
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 1440,
+            "icons": 30
+        },
+        {
+            "page": "pricing",
+            "width": 1440,
+            "icons": 18
+        },
+        {
+            "page": "blog",
+            "width": 1440,
+            "icons": 22
+        },
+        {
+            "page": "blog-details",
+            "width": 1440,
+            "icons": 19
+        },
+        {
+            "page": "contact",
+            "width": 1440,
+            "icons": 21
+        },
+        {
+            "page": "coming-soon",
+            "width": 1440,
+            "icons": 15
+        },
+        {
+            "feature": "Desktop hover, submenu pointer travel, leave close, click, Escape, ArrowDown and mobile tap"
+        }
+    ],
+    "errors": []
+}

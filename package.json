@@ -1,0 +1,15 @@
+{
+  "name": "aurel-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs && node scripts/format.cjs",
+    "start": "node scripts/serve.cjs",
+    "test": "node tests/audit.cjs",
+    "format": "prettier --write pages/*.html index.html documentation/*.html assets/css/*.css assets/js/*.js scripts/*.cjs tests/*.cjs --ignore-path .prettierignore"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "prettier": "^3.6.2"
+  }
+}

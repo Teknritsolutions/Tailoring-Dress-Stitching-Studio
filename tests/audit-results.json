@@ -1,0 +1,122 @@
+{
+    "date": "2026-11-09T16:32:29.207Z",
+    "browser": "Chromium",
+    "widths": [320, 360, 375, 390, 420, 480, 576, 640, 768, 820, 992, 1024, 1280, 1366, 1440, 1920],
+    "pages": [
+        {
+            "page": "404",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "index",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "about",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "home-2",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "service-details",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "services",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "pricing",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "fabric-gallery",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "blog",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "contact",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "blog-details",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        },
+        {
+            "page": "coming-soon",
+            "checks": 32,
+            "brokenImages": [],
+            "overflow": []
+        }
+    ],
+    "errors": [],
+    "functional": [
+        "Root redirects to canonical homepage",
+        "Desktop dropdown click, outside click, ArrowDown and Escape",
+        "Theme toggling and cross-page persistence",
+        "320px mobile navigation and nested dropdown navigation",
+        "Fabric filters, lightbox, filtered next image, Escape and focus restoration",
+        "Article filters and newsletter validation/demo success",
+        "Appointment required fields, email/phone/past-date validation, loading and honest demo success",
+        "FAQ accordion",
+        "Privacy placeholder dialog",
+        "Back to top",
+        "Copy article share link or accessible fallback",
+        "Coming soon notification demo",
+        "Initial system dark preference"
+    ],
+    "rtl": [
+        {
+            "page": "index",
+            "width": 390
+        },
+        {
+            "page": "index",
+            "width": 1440
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 390
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 1440
+        },
+        {
+            "page": "contact",
+            "width": 390
+        },
+        {
+            "page": "contact",
+            "width": 1440
+        }
+    ],
+    "uniqueImages": 92
+}

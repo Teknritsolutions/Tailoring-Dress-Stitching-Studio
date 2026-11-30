@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Website Documentation | Aurel Atelier</title>
+        <meta
+            name="description"
+            content="Installation and customization guide for the Atelier HTML website."
+        />
+        <link rel="icon" href="../assets/icons/favicon.svg" />
+        <script src="../assets/js/theme.js"></script>
+        <link rel="stylesheet" href="../assets/css/style.css" />
+        <link rel="stylesheet" href="../assets/css/dark-mode.css" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="docs-header">
+            <div class="container">
+                <a class="brand" href="../pages/index.html">
+                    <img src="../assets/icons/mark.svg" width="38" height="44" alt="" />
+                    aurel
+                </a>
+                <a href="../pages/index.html">
+                    View website
+                    <svg
+                        class="ui-icon ui-icon-arrow-right"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                    >
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+        </header>
+        <div class="container docs-layout">
+            <nav class="docs-nav" aria-label="Documentation">
+                <a href="#introduction">Introduction</a>
+                <a href="#installation">Installation</a>
+                <a href="#structure">Folder structure</a>
+                <a href="#pages">Page descriptions & section counts</a>
+                <a href="#header">Header customization</a>
+                <a href="#logo">Logo replacement</a>
+                <a href="#favicon">Favicon replacement</a>
+                <a href="#colors">Color customization</a>
+                <a href="#typography">Typography customization</a>
+                <a href="#images">Image replacement</a>
+                <a href="#themes">Theme and direction controls</a>
+                <a href="#rtl">RTL setup</a>
+                <a href="#forms">Form integration</a>
+                <a href="#gallery">Gallery customization</a>
+                <a href="#dependencies">Bootstrap dependencies</a>
+                <a href="#credits">Credits & licensing</a>
+                <a href="#seo">SEO & static hosting</a>
+                <a href="#policies">preview placeholders</a>
+                <a href="#verification">Verification</a>
+                <a href="#changelog">Changelog</a>
+                <a href="#support">Support information</a>
+            </nav>
+            <main id="main">
+                <span class="eyebrow">WEBSITE GUIDE · VERSION 1.0.0</span>
+                <h1>
+                    Made for you.
+                    <br />
+                    Ready to make yours.
+                </h1>
+                <p>Tailoring & Dress Stitching Studio · Atelier</p>
+                <section id="introduction">
+                    <h2>Introduction</h2>
+                    <div>
+                        Atelier is an original static HTML5 tailoring website. It includes two
+                        homepages, eight six-section content pages, two utility pages, shared
+                        navigation, theme controls, RTL support, and preview forms. All business
+                        information, team profiles, prices, and testimonials are illustrative.
+                    </div>
+                </section>
+                <section id="installation">
+                    <h2>Installation</h2>
+                    <div>
+                        Open ../index.html directly or run
+                        <code>npm start</code>
+                        in the project directory, then visit
+                        <code>http://127.0.0.1:4173</code>
+                        . Node.js is only needed for the development server, source regeneration,
+                        and tests. Upload index.html, pages/, assets/, robots.txt and sitemap.xml to
+                        any static host. No build or backend is needed to serve the included HTML.
+                    </div>
+                </section>
+                <section id="structure">
+                    <h2>Folder structure</h2>
+                    <div>
+                        <code>pages/</code>
+                        contains complete standalone pages;
+                        <code>assets/css/</code>
+                        contains Bootstrap and custom styles;
+                        <code>assets/js/</code>
+                        contains behaviour scripts;
+                        <code>assets/images/</code>
+                        contains local original WebP photography;
+                        <code>assets/fonts/</code>
+                        contains local fonts and licenses.
+                        <code>scripts/build.cjs</code>
+                        is the editable source generator.
+                        <code>tests/</code>
+                        contains the verification reports and screenshots.
+                    </div>
+                </section>
+                <section id="pages">
+                    <h2>Page descriptions & section counts</h2>
+                    <div>
+                        <ul>
+                            <li>
+                                index.html: a static redirect to pages/index.html, with a visible
+                                fallback link.
+                            </li>
+                            <li>pages/index.html: classic studio homepage, 10 main sections.</li>
+                            <li>
+                                pages/home-2.html: contemporary editorial homepage, 10 main
+                                sections.
+                            </li>
+                            <li>
+                                About, Services, Service Details, Fabric Gallery, Pricing, Blog,
+                                Blog Details, Contact: 6 main sections each.
+                            </li>
+                            <li>404 and Coming Soon: 1 complete utility composition each.</li>
+                        </ul>
+                        Global header and footer are outside the section counts. All article links
+                        deliberately open the one fully written sample fabric guide.
+                    </div>
+                </section>
+                <section id="header">
+                    <h2>Header customization</h2>
+                    <div>
+                        Change the
+                        <code>nav()</code>
+                        function in
+                        <code>scripts/build.cjs</code>
+                        once, then run
+                        <code>npm run build</code>
+                        . This updates every generated page. Dropdowns support click, keyboard
+                        ArrowDown, Escape, and outside click. Mobile navigation switches below
+                        1200px before links can overlap. Shared footer content is in
+                        <code>footer()</code>
+                        . Direct HTML edits are possible but are replaced by regeneration.
+                    </div>
+                </section>
+                <section id="logo">
+                    <h2>Logo replacement</h2>
+                    <div>
+                        Replace the local SVGs in
+                        <code>assets/icons/</code>
+                        . The original needle-and-thread mark is used alongside a live text wordmark
+                        for crisp display. Included variants: logo.svg, logo-light.svg,
+                        logo-dark.svg, compact.svg, mark.svg, mark-light.svg. Keep the viewBox and
+                        image proportions when swapping assets.
+                    </div>
+                </section>
+                <section id="favicon">
+                    <h2>Favicon replacement</h2>
+                    <div>
+                        Replace
+                        <code>assets/icons/favicon.svg</code>
+                        . Every website page and the documentation reference this local file.
+                        Provide PNG fallbacks if your target browser requirements call for them.
+                    </div>
+                </section>
+                <section id="colors">
+                    <h2>Color customization</h2>
+                    <div>
+                        Edit semantic CSS custom properties at the start of
+                        <code>assets/css/style.css</code>
+                        . The palette uses burgundy #702F46, ivory #FAF8F4, warm cream #F2ECE5, and
+                        a restrained antique accent. Change the matching dark tokens in
+                        <code>dark-mode.css</code>
+                        . The same tokens drive buttons, cards, forms, and dialogs.
+                    </div>
+                </section>
+                <section id="typography">
+                    <h2>Typography customization</h2>
+                    <div>
+                        Headings use locally hosted Playfair Display; body and UI use Inter. Font
+                        files and OFL licenses are in
+                        <code>assets/fonts/</code>
+                        . Update the @font-face declarations and --heading / --body tokens to
+                        replace them. Fluid heading sizes and responsive rules live in style.css and
+                        responsive.css. Use the same scale across pages.
+                    </div>
+                </section>
+                <section id="images">
+                    <h2>Image replacement</h2>
+                    <div>
+                        All 100 content photographs were generated individually with the built-in
+                        imagegen tool and stored locally as WebP. No content image is reused on
+                        another page. Replace a photograph with a new image of the same intended
+                        subject and suitable aspect ratio. Keep descriptive alt text. The primary
+                        hero is eager-loaded; below-fold images use lazy loading. Image provenance
+                        and subject prompts are recorded in
+                        <code>scripts/image-manifest.json</code>
+                        and
+                        <code>assets/images/IMAGE-CREDITS.md</code>
+                        . Generated imagery is illustrative and should be reviewed for your intended
+                        commercial distribution and marketplace rules.
+                    </div>
+                </section>
+                <section id="themes">
+                    <h2>Dark mode configuration</h2>
+                    <div>
+                        <code>theme.js</code>
+                        executes before styles to prevent theme flashing. It reads the saved
+                        atelier-theme preference or the operating system setting. The header button
+                        switches themes and persists the choice across pages. Storage errors are
+                        handled gracefully. Clear that localStorage key to return to system
+                        preference. There is no third-party tracking.
+                    </div>
+                </section>
+                <section id="rtl">
+                    <h2>RTL setup</h2>
+                    <div>
+                        Set
+                        <code>dir="rtl"</code>
+                        on the html element, or append
+                        <code>?dir=rtl</code>
+                        for a preview. To enable it globally, change the html website in
+                        scripts/build.cjs and regenerate. Logical padding, margins, grid direction,
+                        forms, dropdowns, and directional arrows mirror automatically. The lightbox
+                        arrow keys follow the active direction. English copy remains as supplied;
+                        translate content separately.
+                    </div>
+                </section>
+                <section id="forms">
+                    <h2>Form integration</h2>
+                    <div>
+                        Forms are explicitly static demos. No data is transmitted or persisted.
+                        <code>forms.js</code>
+                        provides required-field, name, email, phone, and non-past-date validation,
+                        accessible error messages, a loading state, and success/error feedback.
+                        Configure
+                        <code>appointmentEndpoint</code>
+                        and
+                        <code>newsletterEndpoint</code>
+                        with your own HTTPS provider to enable JSON POST. The provider must support
+                        CORS and return a successful HTTP status only when a request is accepted.
+                        Keep API keys server-side. Add server validation, spam controls, consent
+                        language, and your real privacy policy before production use. A submitted
+                        request is not a confirmed appointment.
+                    </div>
+                </section>
+                <section id="gallery">
+                    <h2>Gallery customization</h2>
+                    <div>
+                        Change the
+                        <code>fabrics</code>
+                        data array in scripts/build.cjs and add a distinct local image for each
+                        fabric. Update the filter list when adding categories.
+                        <code>gallery.js</code>
+                        handles filtering, accessible pressed states, counts, and a native dialog
+                        lightbox with next/previous, Escape, focus restoration, and scroll locking.
+                        Blog category filtering uses the same component.
+                    </div>
+                </section>
+                <section id="dependencies">
+                    <h2>Bootstrap and SVG icons</h2>
+                    <div>
+                        Bootstrap 5.3.3 is hosted locally under the MIT license. The website uses a
+                        curated set of Lucide outline SVG icons under the ISC license, plus an
+                        original matching Pinterest mark. Inline SVG artwork is generated by
+                        assets/js/icons.js; there is no icon-font dependency or external runtime
+                        CDN. Source icon data and the Lucide license are included for customization.
+                        Playwright and Prettier are development dependencies only.
+                    </div>
+                </section>
+                <section id="credits">
+                    <h2>Credits & licensing</h2>
+                    <div>
+                        Original design, copy, SVG brand assets, and individual AI-generated
+                        photography were created for this project. Font licenses: Inter and Playfair
+                        Display, SIL Open Font License 1.1. Bootstrap: MIT. Lucide: ISC. Preserve
+                        bundled third-party license notices. No stock photography or reference-site
+                        assets were copied. Image generation does not establish exclusive copyright
+                        or guarantee acceptance by a marketplace; check the distribution rules
+                        applicable to your listing.
+                    </div>
+                </section>
+                <section id="seo">
+                    <h2>SEO & static hosting</h2>
+                    <div>
+                        Each page has a unique title, description, H1, and Open Graph text. Replace
+                        example.com in sitemap.xml and robots.txt before launch and add canonical
+                        URLs for your real domain. Replace preview business details, set a real
+                        social sharing image, and configure your host’s 404 handling. The included
+                        local server returns the branded 404 document for missing paths. Do not
+                        publish invented business schema or review ratings.
+                    </div>
+                </section>
+                <section id="policies">
+                    <h2>preview placeholders</h2>
+                    <div>
+                        The address, phone, email, hours, social buttons, privacy, and terms are
+                        clearly marked demonstration content. Footer social buttons explain how to
+                        add your own destination. Privacy and terms open usable placeholder dialogs.
+                        Add real profiles and appropriate policies before production. The Google Map
+                        shows a clearly labeled sample location at the Eiffel Tower in Paris.
+                        Replace its query and the contact address with your studio location. No real
+                        business location or launch date is claimed.
+                    </div>
+                </section>
+                <section id="verification">
+                    <h2>Verification</h2>
+                    <div>
+                        Run
+                        <code>npm install</code>
+                        if developer dependencies are missing,
+                        <code>npm start</code>
+                        in one terminal, then
+                        <code>npm test</code>
+                        in another. Install a supported Playwright Chromium browser if needed with
+                        <code>npx playwright install chromium</code>
+                        . The test suite checks all 16 requested widths in light and dark themes,
+                        local links, section counts, image uniqueness, missing images, horizontal
+                        overflow, and interactions. See
+                        <code>tests/audit-results.json</code>
+                        and the delivery audit for actual results. Firefox, Safari, and Edge are not
+                        implied by a Chromium result.
+                    </div>
+                </section>
+                <section id="changelog">
+                    <h2>Changelog</h2>
+                    <div>
+                        Version 1.0.0 · November 9, 2026. Initial complete static website, original
+                        photography and brand, accessible interactions, responsive themes, RTL
+                        support, documentation and browser audit.
+                    </div>
+                </section>
+                <section id="support">
+                    <h2>Support information</h2>
+                    <div>
+                        website author: add your business name. Support email: add your support
+                        address. Support URL: add your help centre URL. These are intentional
+                        editable documentation placeholders, not an operating support service.
+                    </div>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>
+
+<!-- Shared SVG icons: assets/js/icons.js. Supporting text size: --paragraph-size, 16px. Home menu supports desktop hover, click and keyboard navigation. -->
+
+<!-- Inner-page photographic heroes are shared by banner() and heroPages in scripts/build.cjs. New layouts are styled in assets/css/sections.css. Hero photos and metadata are editable in one central source. -->

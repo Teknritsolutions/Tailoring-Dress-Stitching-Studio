@@ -1,0 +1,756 @@
+[
+    {
+        "name": "home-hero-custom-tailoring",
+        "file": "assets/images/home-hero-custom-tailoring.webp",
+        "generationFile": "exec-9e8a612a-1bf7-4b7a-9991-4d76d863d566.png",
+        "subject": "Indian woman tailor working with burgundy silk at a vintage sewing machine",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/studio-story",
+        "file": "assets/images/home-1/studio-story.webp",
+        "generationFile": "exec-1a2c11e3-72f9-4f0f-8c52-35b464c39e58.png",
+        "subject": "A sunlit boutique tailoring studio interior, linen curtains, walnut cutting table, burgundy textiles, no people.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/alteration",
+        "file": "assets/images/home-1/alteration.webp",
+        "generationFile": "exec-bb783d4a-31b9-47cb-b00e-8721b5b3acd7.png",
+        "subject": "A female tailor pinning the hem of a navy dress on a mannequin, close view of realistic hands and pins.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/hand-finish",
+        "file": "assets/images/home-1/hand-finish.webp",
+        "generationFile": "exec-8b7e62b7-6c26-4ba1-99f4-42a3a227db64.png",
+        "subject": "Extreme close-up skilled hands hand sewing a fine seam in ivory silk, needle and burgundy thread.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/craft",
+        "file": "assets/images/home-1/craft.webp",
+        "generationFile": "exec-66573632-edba-495b-912e-5f28b30d12bc.png",
+        "subject": "Close-up black sewing machine stitching a precise seam on cream cotton fabric, warm workshop.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/blouse",
+        "file": "assets/images/home-1/blouse.webp",
+        "generationFile": "exec-120f78d2-9a5d-4f5e-9555-0eeb8c44247b.png",
+        "subject": "A tailored burgundy silk Indian blouse with short sleeves displayed on ivory dress form, front view.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/suit",
+        "file": "assets/images/home-1/suit.webp",
+        "generationFile": "exec-f8ddcc6f-4b79-45bc-83bb-8cbbdc348526.png",
+        "subject": "A sage green women's Indian salwar suit, matching tailored tunic and trousers on a mannequin.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/bridal",
+        "file": "assets/images/home-1/bridal.webp",
+        "generationFile": "exec-fe34c84d-fc15-41b0-9d48-dccb918704f2.png",
+        "subject": "A plum silk bridal blouse with delicate antique gold embroidery on a dress form, portrait catalog.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/kids",
+        "file": "assets/images/home-1/kids.webp",
+        "generationFile": "exec-b611c889-2e6f-4d37-b54a-ac23564f4b36.png",
+        "subject": "A child's cream and blush festive dress with delicate lace trim on a small dress form.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/kurti",
+        "file": "assets/images/home-1/kurti.webp",
+        "generationFile": "exec-0c1279cd-c202-42bc-8feb-1b638376abae.png",
+        "subject": "A terracotta linen designer kurti with side slits on a dress form, natural boutique setting.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/cotton",
+        "file": "assets/images/home-1/cotton.webp",
+        "generationFile": "exec-86d719d7-4cf5-45b2-846a-c9567594fccb.png",
+        "subject": "Macro photograph of folded ivory cotton fabric, tactile natural woven texture.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/festive",
+        "file": "assets/images/home-1/festive.webp",
+        "generationFile": "exec-fec90930-8e6b-4398-b17c-37c515b8d5ae.png",
+        "subject": "Child-sized mustard festive kurta and ivory trousers displayed together on wooden hanger.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/silk",
+        "file": "assets/images/home-1/silk.webp",
+        "generationFile": "exec-01c80b71-e017-4fb7-becb-fb6813456cdc.png",
+        "subject": "Close photograph of luxurious burgundy silk draped in soft folds.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/embroidery",
+        "file": "assets/images/home-1/embroidery.webp",
+        "generationFile": "exec-baf00b1b-7276-46bd-8633-aa743f706c45.png",
+        "subject": "Close photograph of antique gold floral hand embroidery on mauve textile.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/linen",
+        "file": "assets/images/home-1/linen.webp",
+        "generationFile": "exec-924e6e93-a93d-4be9-afb5-dcb87496af2b.png",
+        "subject": "Close photograph of folded oatmeal linen textile and visible organic weave.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/custom-suit",
+        "file": "assets/images/home-1/custom-suit.webp",
+        "generationFile": "exec-c5c5cd60-1008-449d-9164-9e679772cb20.png",
+        "subject": "An elegant ivory women's tailored trouser suit on mannequin in a warm minimalist studio.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/everyday",
+        "file": "assets/images/home-2/everyday.webp",
+        "generationFile": "exec-735c3382-1ede-4e58-9102-03b291d77187.png",
+        "subject": "A cream linen everyday tunic dress with pockets hanging from a wooden hanger on a neutral plaster wall.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/evening",
+        "file": "assets/images/home-1/evening.webp",
+        "generationFile": "exec-dd5580e1-c16c-4e09-ad1c-d260c07e94ce.png",
+        "subject": "A flowing dusty rose evening dress with an immaculate tailored hem on dress form.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-1/fitting",
+        "file": "assets/images/home-1/fitting.webp",
+        "generationFile": "exec-449f9c4e-8512-434b-a6b7-1d54d76f53b3.png",
+        "subject": "A professional Indian woman tailor taking shoulder measurements of an adult woman in a modest cream dress, atelier.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/occasion",
+        "file": "assets/images/home-2/occasion.webp",
+        "generationFile": "exec-bbac6fb7-dc27-43a3-a175-69cc93e76312.png",
+        "subject": "A sophisticated midnight blue occasion dress on a mannequin, beautiful fitted silhouette.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/hero",
+        "file": "assets/images/home-2/hero.webp",
+        "generationFile": "exec-34ae524f-4b4a-4992-9441-75a4bce4117a.png",
+        "subject": "Wide editorial fashion photograph of a woman in an elegant burgundy tailored tunic and cream trousers standing in a warm sunlit ivory boutique, full body.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/traditional",
+        "file": "assets/images/home-2/traditional.webp",
+        "generationFile": "exec-5cc11f42-47bc-4f52-8cde-d414ac5a5fb7.png",
+        "subject": "Burgundy embroidered anarkali dress on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/fabric-1",
+        "file": "assets/images/home-2/fabric-1.webp",
+        "generationFile": "exec-ac075527-a098-4350-abf9-50e1f82d4931.png",
+        "subject": "Edit this photograph by widening the camera framing. Preserve the woman's identity, cream blouse, burgundy atelier palette and the exact tailoring subject: Checking the texture of ivory cotton fabric. Show her COMPLETE head including all hair with generous clear headroom, her full face, and her hands working with the fabric. Move the camera back to a waist-up editorial composition. Keep her face in the central third of the image and her hands near the middle below it so common responsive crops retain both. Natural photography, realistic anatomy, same warm window light and atelier. Landscape 4:3 composition. Do not cut the forehead, hair, chin or hands at the frame edge. No text or watermark.",
+        "tool": "Built-in imagegen",
+        "previousGenerationFile": "exec-6465af02-5257-4265-a463-011eafa64701.png"
+    },
+    {
+        "name": "home-2/alterations",
+        "file": "assets/images/home-2/alterations.webp",
+        "generationFile": "exec-6f070a9b-1744-4ae4-91f2-95cc9b684488.png",
+        "subject": "Tailor adjusting beige women's jacket cuff",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/fabric-2",
+        "file": "assets/images/home-2/fabric-2.webp",
+        "generationFile": "exec-22103db2-597e-4cd5-b357-c59cb1663ab3.png",
+        "subject": "Dusty rose draped silk macro",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/measurements",
+        "file": "assets/images/home-2/measurements.webp",
+        "generationFile": "exec-369a2e71-8613-4a03-bb63-9ad1fdde2d6f.png",
+        "subject": "Indian woman tailor measuring adult woman's waist over ivory tunic",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/fabric-3",
+        "file": "assets/images/home-2/fabric-3.webp",
+        "generationFile": "exec-d822fcee-3239-4656-af05-ab4bf342d6bf.png",
+        "subject": "Folded sand colored linen macro",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/showcase-1",
+        "file": "assets/images/home-2/showcase-1.webp",
+        "generationFile": "exec-97a622d8-f95a-4dec-9456-543d09f03a80.png",
+        "subject": "Blush silk midi dress on dress form",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/studio",
+        "file": "assets/images/home-2/studio.webp",
+        "generationFile": "exec-29053c44-fb53-43d3-939a-eb3c10eb41f4.png",
+        "subject": "Woman tailor drawing kraft paper garment patterns at worktable",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/showcase-2",
+        "file": "assets/images/home-2/showcase-2.webp",
+        "generationFile": "exec-86625533-dc88-4f46-93a7-e370c52485b8.png",
+        "subject": "Olive women's trouser suit on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/season-1",
+        "file": "assets/images/home-2/season-1.webp",
+        "generationFile": "exec-fa956627-1c65-47fa-ba80-e13bca5ce42d.png",
+        "subject": "Rust linen summer dress on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/showcase-3",
+        "file": "assets/images/home-2/showcase-3.webp",
+        "generationFile": "exec-d28b0438-9e22-4e1e-9a93-192ffeb875d7.png",
+        "subject": "Ivory kurta with burgundy embroidery on hanger",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/season-2",
+        "file": "assets/images/home-2/season-2.webp",
+        "generationFile": "exec-6ad33cdb-4e10-4885-9640-eabea59af623.png",
+        "subject": "Maroon festive Indian women's suit on dress form",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/season-3",
+        "file": "assets/images/home-2/season-3.webp",
+        "generationFile": "exec-535c1e14-b39b-43d8-9ac5-7d0218c4146a.png",
+        "subject": "Cream women's blazer and pleated skirt on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "about/hero",
+        "file": "assets/images/about/hero.webp",
+        "generationFile": "exec-7be614ac-3326-402a-938e-29326a34cc99.png",
+        "subject": "Quiet sunlit tailoring studio interior",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "about/story",
+        "file": "assets/images/about/story.webp",
+        "generationFile": "exec-64687d48-157f-4db0-bfac-e510d870b8ba.png",
+        "subject": "Woman tailor cutting burgundy cloth on oak table",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "about/mira",
+        "file": "assets/images/about/mira.webp",
+        "generationFile": "exec-59657a20-7c81-4860-8d1e-6d54da6dd0c3.png",
+        "subject": "Fictional Indian woman master tailor portrait age 42 wearing cream shirt in studio",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "about/anaya",
+        "file": "assets/images/about/anaya.webp",
+        "generationFile": "exec-c2cec63b-1eb1-4e49-a83c-58a9ce9db685.png",
+        "subject": "Fictional Indian woman designer portrait age 30 wearing plum blouse in studio",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "about/leena",
+        "file": "assets/images/about/leena.webp",
+        "generationFile": "exec-c205a4a8-b6b5-4e1b-bda7-0c25b1ee4ac7.png",
+        "subject": "Fictional Indian woman embroidery specialist portrait age 35 in beige outfit in studio",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/dress",
+        "file": "assets/images/services/dress.webp",
+        "generationFile": "exec-246e0d81-ebb3-45f0-8986-035d415b5318.png",
+        "subject": "Caramel linen midi dress on dress form",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "about/promise",
+        "file": "assets/images/about/promise.webp",
+        "generationFile": "exec-828e24a3-9ee3-43bf-8f85-86759ecb2d9f.png",
+        "subject": "Edit this photograph by widening the camera framing. Preserve the woman's identity, cream blouse, burgundy atelier palette and the exact tailoring subject: Careful hand finishing of an ivory silk garment lining. Show her COMPLETE head including all hair with generous clear headroom, her full face, and her hands working with the fabric. Move the camera back to a waist-up editorial composition. Keep her face in the central third of the image and her hands near the middle below it so common responsive crops retain both. Natural photography, realistic anatomy, same warm window light and atelier. Landscape 4:3 composition. Do not cut the forehead, hair, chin or hands at the frame edge. No text or watermark.",
+        "tool": "Built-in imagegen",
+        "previousGenerationFile": "exec-1a1b1cc9-6808-4f78-a1b4-d398bdf73cd6.png"
+    },
+    {
+        "name": "services/hero",
+        "file": "assets/images/services/hero.webp",
+        "generationFile": "exec-86255387-1ab7-450e-9eac-eda3c2003db5.png",
+        "subject": "Overhead brass shears measuring tape and thread on burgundy cloth",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/alterations",
+        "file": "assets/images/services/alterations.webp",
+        "generationFile": "exec-3368e0bb-5e0e-4ddf-9def-0cd6e956df05.png",
+        "subject": "Tailor hands pinning blue trouser hem",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/occasion",
+        "file": "assets/images/services/occasion.webp",
+        "generationFile": "exec-404426ec-1cf5-4bac-87cd-f73001875dcb.png",
+        "subject": "Wine colored occasion gown with modest sleeves on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/bridal",
+        "file": "assets/images/services/bridal.webp",
+        "generationFile": "exec-5270cc5a-737f-455e-a46c-1dd58c7df790.png",
+        "subject": "Red bridal blouse with antique gold embroidery closeup",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/blouse",
+        "file": "assets/images/services/blouse.webp",
+        "generationFile": "exec-ff192973-14f2-41c3-aa93-a8ec3b76a400.png",
+        "subject": "Dusty pink boat neck silk blouse on dress form",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/embroidery",
+        "file": "assets/images/services/embroidery.webp",
+        "generationFile": "exec-2e5e8c84-51e8-4656-8427-5f98788f9738.png",
+        "subject": "Hands using hoop to embroider flowers on ivory linen",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/suit",
+        "file": "assets/images/services/suit.webp",
+        "generationFile": "exec-a3eb83df-49d2-460d-8dde-10133221e991.png",
+        "subject": "Sage green women's tunic suit with cream trousers on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/pattern",
+        "file": "assets/images/services/pattern.webp",
+        "generationFile": "exec-fc716e90-d89e-4071-a8c4-5abd81c876b2.png",
+        "subject": "Overhead kraft garment patterns chalk and brass shears",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/kids",
+        "file": "assets/images/services/kids.webp",
+        "generationFile": "exec-b1853653-01af-4954-baf0-f65dc3ab3b70.png",
+        "subject": "Child's pale blue embroidered dress on small dress form",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "service-details/hero",
+        "file": "assets/images/service-details/hero.webp",
+        "generationFile": "exec-b98494a8-ef56-423d-ba0b-cfdb6562eae1.png",
+        "subject": "Tailor hand sewing burgundy blouse at wooden table",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "service-details/classic",
+        "file": "assets/images/service-details/classic.webp",
+        "generationFile": "exec-cdb5988d-ea3b-402b-aca7-dbdbbd9a4dae.png",
+        "subject": "Classic ivory silk short sleeve round neck blouse on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "service-details/designer",
+        "file": "assets/images/service-details/designer.webp",
+        "generationFile": "exec-ea176ee7-da76-4cde-9633-a611e087dd13.png",
+        "subject": "Teal boat neck Indian blouse on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "service-details/bridal",
+        "file": "assets/images/service-details/bridal.webp",
+        "generationFile": "exec-0c879436-dac1-4a5c-b5e7-864d301060c3.png",
+        "subject": "Maroon bridal blouse with gold floral embroidery on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "service-details/embroidered",
+        "file": "assets/images/service-details/embroidered.webp",
+        "generationFile": "exec-687c332c-404f-40d4-9524-63799a4e7542.png",
+        "subject": "Dusty pink floral embroidered blouse on mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/hero",
+        "file": "assets/images/gallery/hero.webp",
+        "generationFile": "exec-b4563405-5ff3-462f-bfc7-e1bfb0c5c9ff.png",
+        "subject": "Beautiful premium fabric library with stacks of silk cotton linen",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-1",
+        "file": "assets/images/gallery/fabric-1.webp",
+        "generationFile": "exec-f90c4a6d-270f-4569-9edf-d0fb29b6a797.png",
+        "subject": "Ivory cotton fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-6",
+        "file": "assets/images/gallery/fabric-6.webp",
+        "generationFile": "exec-93b27adc-4985-444f-9fa6-e19ba6546bd5.png",
+        "subject": "Moss silk fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-7",
+        "file": "assets/images/gallery/fabric-7.webp",
+        "generationFile": "exec-c630ca5d-62c3-482d-a042-31c1159032ac.png",
+        "subject": "Oatmeal linen fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-2",
+        "file": "assets/images/gallery/fabric-2.webp",
+        "generationFile": "exec-ba1cc1f8-e03c-4bb1-bba9-78e5aa656451.png",
+        "subject": "Rose cotton fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-8",
+        "file": "assets/images/gallery/fabric-8.webp",
+        "generationFile": "exec-f1bc6612-fdac-49f3-81da-2e0da542300a.png",
+        "subject": "Terracotta linen fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-9",
+        "file": "assets/images/gallery/fabric-9.webp",
+        "generationFile": "exec-62328933-cb94-48a3-aa7e-9e201c222888.png",
+        "subject": "Olive linen fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-3",
+        "file": "assets/images/gallery/fabric-3.webp",
+        "generationFile": "exec-7ffe50c3-e427-4bb6-8144-1366a84011f6.png",
+        "subject": "Indigo cotton fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-10",
+        "file": "assets/images/gallery/fabric-10.webp",
+        "generationFile": "exec-d83e57d1-791c-436a-a0d1-b3e0269a53a7.png",
+        "subject": "Floral embroidered ivory fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-4",
+        "file": "assets/images/gallery/fabric-4.webp",
+        "generationFile": "exec-11150231-2dc9-4267-b2ec-1aae69aa56a1.png",
+        "subject": "Burgundy silk fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-11",
+        "file": "assets/images/gallery/fabric-11.webp",
+        "generationFile": "exec-02ce3267-e9c0-4333-bcbd-899047c2e81f.png",
+        "subject": "Gold embroidered maroon fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-5",
+        "file": "assets/images/gallery/fabric-5.webp",
+        "generationFile": "exec-7c4ff48a-25fe-4f3b-b8d9-0a37168085a0.png",
+        "subject": "Champagne silk fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/fabric-12",
+        "file": "assets/images/gallery/fabric-12.webp",
+        "generationFile": "exec-08bc251e-8759-449e-94e1-1247324c3458.png",
+        "subject": "Dusty rose occasion jacquard fabric macro textile product photograph, gently draped folds",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/pairing-1",
+        "file": "assets/images/gallery/pairing-1.webp",
+        "generationFile": "exec-e4917c10-31e9-4cc2-b7a3-2644d5ac75fc.png",
+        "subject": "Reframe this image as a wider premium editorial photograph. Keep the same person, outfit, warm tailoring studio and subject: woman tailor arranging ivory linen beside plum silk. Show the COMPLETE head and hairstyle with at least 10 percent clear space above it, the full face and working hands. Use a comfortable waist-up view, face in the central third, hands near the center below the face. Preserve realistic anatomy, material texture and natural light. Landscape 4:3, no text or watermark. Do not crop the head or forehead at any edge.",
+        "tool": "Built-in imagegen",
+        "previousGenerationFile": "exec-0bff52c6-9a45-4a21-9c43-f43bf22c7446.png"
+    },
+    {
+        "name": "gallery/pairing-2",
+        "file": "assets/images/gallery/pairing-2.webp",
+        "generationFile": "exec-cb37ff7e-98e7-4525-93ed-6ef897b39966.png",
+        "subject": "Rose cotton beside gold embroidered mesh fabric on stone",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/featured",
+        "file": "assets/images/blog/featured.webp",
+        "generationFile": "exec-186676f4-8de5-46b6-94d2-d5365a74e7e4.png",
+        "subject": "Reframe this image as a wider premium editorial photograph. Keep the same person, outfit, warm tailoring studio and subject: male tailor comparing ivory and burgundy fabric swatches. Show the COMPLETE head and hairstyle with at least 10 percent clear space above it, the full face and working hands. Use a comfortable waist-up view, face in the central third, hands near the center below the face. Preserve realistic anatomy, material texture and natural light. Landscape 4:3, no text or watermark. Do not crop the head or forehead at any edge.",
+        "tool": "Built-in imagegen",
+        "previousGenerationFile": "exec-9e1c1e07-43f5-4118-89f3-33ae6e3f6c1a.png"
+    },
+    {
+        "name": "blog/article-5",
+        "file": "assets/images/blog/article-5.webp",
+        "generationFile": "exec-f6cdacd6-e45a-4274-9751-e7cb75636219.png",
+        "subject": "Burgundy occasion shawl draped on ivory mannequin",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/article-1",
+        "file": "assets/images/blog/article-1.webp",
+        "generationFile": "exec-10a53c5b-472b-49a4-8d86-838c56841da7.png",
+        "subject": "Folded cotton garments fabric care label and wooden brush",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/article-6",
+        "file": "assets/images/blog/article-6.webp",
+        "generationFile": "exec-54c19ea1-0268-4e65-8c13-2c04aca06d3c.png",
+        "subject": "Edit this photograph by widening the camera framing. Preserve the woman's identity, cream blouse, burgundy atelier palette and the exact tailoring subject: Inspecting a clean French seam on an ivory garment. Show her COMPLETE head including all hair with generous clear headroom, her full face, and her hands working with the fabric. Move the camera back to a waist-up editorial composition. Keep her face in the central third of the image and her hands near the middle below it so common responsive crops retain both. Natural photography, realistic anatomy, same warm window light and atelier. Landscape 4:3 composition. Do not cut the forehead, hair, chin or hands at the frame edge. No text or watermark.",
+        "tool": "Built-in imagegen",
+        "previousGenerationFile": "exec-8c62f577-b0e7-48b6-9a9c-3cd9f60d53e2.png"
+    },
+    {
+        "name": "blog/article-2",
+        "file": "assets/images/blog/article-2.webp",
+        "generationFile": "exec-6fa9cbea-5bf6-42fa-ab81-65ac9a414214.png",
+        "subject": "Tailor fitting measuring tape around mannequin waist",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog-details/featured",
+        "file": "assets/images/blog-details/featured.webp",
+        "generationFile": "exec-59709471-6645-4085-b240-abe3b9c8be24.png",
+        "subject": "Overhead cotton silk linen swatches with notebook and shears on oak",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/article-3",
+        "file": "assets/images/blog/article-3.webp",
+        "generationFile": "exec-808e5e8a-40f7-412b-bc40-2fad4a48ff8c.png",
+        "subject": "Sage kurti with delicate trim on wooden hanger",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog-details/support",
+        "file": "assets/images/blog-details/support.webp",
+        "generationFile": "exec-a9b2c21d-d905-42c2-8bea-27ac42b965dc.png",
+        "subject": "Hands holding ivory cotton to soft window light",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/article-4",
+        "file": "assets/images/blog/article-4.webp",
+        "generationFile": "exec-64b7b03d-bd20-4ef1-8624-4a4f0ac86d95.png",
+        "subject": "Tailor chalk marking blue linen pattern",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog-details/related-1",
+        "file": "assets/images/blog-details/related-1.webp",
+        "generationFile": "exec-197f06a4-2d5d-4398-b176-c81e63b37bd0.png",
+        "subject": "Folded linen garments and lavender sachet in wardrobe",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog-details/related-2",
+        "file": "assets/images/blog-details/related-2.webp",
+        "generationFile": "exec-6e71ed25-0f90-4e99-a637-ab11d2b6ee9a.png",
+        "subject": "Measuring tape notebook on burgundy cloth",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog-details/related-3",
+        "file": "assets/images/blog-details/related-3.webp",
+        "generationFile": "exec-a382f40a-20a7-485d-87e3-7446e2186a64.png",
+        "subject": "Earthy ivory rust plum fabric swatches on stone",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "contact/hero",
+        "file": "assets/images/contact/hero.webp",
+        "generationFile": "exec-c587218f-02b4-4f06-9c28-5a342ee47464.png",
+        "subject": "Welcoming boutique tailor reception desk dress form and fabric swatches, no signage",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "testimonials/priya-classic",
+        "file": "assets/images/testimonials/priya-classic.webp",
+        "generationFile": "exec-f63a53f2-b606-4e66-adf3-a8d392384951.png",
+        "subject": "Use case: photorealistic-natural. Create one professional head-and-shoulders portrait of a fictional Indian woman in her early thirties, shoulder-length dark hair, ivory blouse. Friendly natural expression, authentic realistic face, softly blurred warm ivory studio background, gentle natural window lighting, elegant boutique tailoring website client portrait. Face centered with generous room around the head so it can be cropped into a small circular avatar. No text, logos or watermark. Single square photograph.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "testimonials/meera-classic",
+        "file": "assets/images/testimonials/meera-classic.webp",
+        "generationFile": "exec-276bea42-44a0-47c9-b5ca-87f1f3ac700b.png",
+        "subject": "Use case: photorealistic-natural. Create one professional head-and-shoulders portrait of a fictional Indian woman in her early forties, long dark hair loosely tied back, muted sage blouse. Friendly natural expression, authentic realistic face, softly blurred warm ivory studio background, gentle natural window lighting, elegant boutique tailoring website client portrait. Face centered with generous room around the head so it can be cropped into a small circular avatar. No text, logos or watermark. Single square photograph.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "testimonials/aditi-classic",
+        "file": "assets/images/testimonials/aditi-classic.webp",
+        "generationFile": "exec-a8a6ff1c-cabc-417f-bcb3-b3b3b759c518.png",
+        "subject": "Use case: photorealistic-natural. Create one professional head-and-shoulders portrait of a fictional Indian woman in her late twenties, wavy dark hair, dusty rose blouse. Friendly natural expression, authentic realistic face, softly blurred warm ivory studio background, gentle natural window lighting, elegant boutique tailoring website client portrait. Face centered with generous room around the head so it can be cropped into a small circular avatar. No text, logos or watermark. Single square photograph.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/journey-workshop",
+        "file": "assets/images/home-2/journey-workshop.webp",
+        "generationFile": "exec-39de1680-d0fe-4841-a99b-480887650b27.png",
+        "subject": "Use case: photorealistic-natural. Create ONE original photograph for a premium tailoring website. Vertical editorial photograph of an Indian woman tailor carefully arranging paper garment patterns, fabric swatches and a measuring tape at a walnut cutting table in an elegant warm ivory tailoring atelier. Show her working naturally, with a generous composition useful for a tall supporting photo. Natural realistic materials, anatomically accurate hands if present, professional fashion editorial quality, no text, logos or watermark. Portrait composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/visit-background",
+        "file": "assets/images/home-2/visit-background.webp",
+        "generationFile": "exec-1f6b2667-9f88-49a3-a3e7-5b97ee927901.png",
+        "subject": "Use case: photorealistic-natural. Create ONE original photograph for a premium tailoring website. Wide panoramic photograph of a welcoming premium women's tailoring boutique interior, warm walnut reception table, ivory dress forms, burgundy silk drapes, beautifully organized fabric shelves, soft afternoon window light. Atmospheric open space in the left and middle for overlaid text, no signage. Natural realistic materials, anatomically accurate hands if present, professional fashion editorial quality, no text, logos or watermark. Landscape panoramic composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/finishing-detail",
+        "file": "assets/images/home-2/finishing-detail.webp",
+        "generationFile": "exec-9f510df2-1a01-43cb-8711-0e9d8ba5cf28.png",
+        "subject": "Use case: photorealistic-natural. Create ONE original photograph for a premium tailoring website. Premium close-up editorial photograph of skilled realistic hands hand-finishing the immaculate inside seam of a burgundy silk garment with ivory lining. A needle, fine thread and subtle brass tailoring tools on a walnut worktable. Tactile textile detail, thoughtful craftsmanship. Natural realistic materials, anatomically accurate hands if present, professional fashion editorial quality, no text, logos or watermark. Landscape panoramic composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "pricing/hero",
+        "file": "assets/images/pricing/hero.webp",
+        "generationFile": "exec-1bd568e4-4176-45da-97d6-b25cc6dd8904.png",
+        "subject": "Use case: photorealistic-natural. Create ONE original photograph for a premium tailoring website. Very wide editorial still life of brass tailoring shears, a measuring tape, neat garment pattern sheets and burgundy silk on a warm oak atelier worktable. Carefully composed premium tailoring photography, open textured background suitable for centered white heading overlay. Natural realistic materials, anatomically accurate hands if present, professional fashion editorial quality, no text, logos or watermark. Landscape panoramic composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/hero",
+        "file": "assets/images/blog/hero.webp",
+        "generationFile": "exec-458a16fa-c3ce-4670-9177-fdb9bd4417fa.png",
+        "subject": "Use case: photorealistic-natural. Create ONE original photograph for a premium tailoring website. Very wide premium editorial photograph of a tailor's design notebook with no readable writing, fabric swatches, thread spools and a cream linen garment beside a sunlit atelier window. Warm ivory walnut and muted burgundy palette, composed as a journal-inspired background. Natural realistic materials, anatomically accurate hands if present, professional fashion editorial quality, no text, logos or watermark. Landscape panoramic composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog-details/hero",
+        "file": "assets/images/blog-details/hero.webp",
+        "generationFile": "exec-4aabd360-5e9e-400d-8d6d-e44aa8babd35.png",
+        "subject": "Use case: photorealistic-natural. Create ONE original photograph for a premium tailoring website. Wide high quality editorial still life of cotton linen and silk cloth elegantly draped across a boutique fabric selection table, natural tactile detail, soft lighting, ivory oatmeal and burgundy fabrics with dark walnut accents, suitable for a fabric selection article background. Natural realistic materials, anatomically accurate hands if present, professional fashion editorial quality, no text, logos or watermark. Landscape panoramic composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "about/values-craft",
+        "file": "assets/images/about/values-craft.webp",
+        "generationFile": "exec-622b141b-0e52-484f-9b9b-d6400748ee4c.png",
+        "subject": "Photorealistic premium bespoke tailoring editorial photograph, landscape 4:3. Close-up of artisan hands carefully hand-stitching an ivory linen garment with a fine needle and burgundy thread on a warm walnut worktable. Antique brass scissors and neatly rolled burgundy fabric softly blurred in background. Soft natural window light, warm cream and muted wine palette, refined quiet boutique atelier, realistic fingers and fabric texture. Hands and garment only, no partial face, no text, no logo, no watermark. Balanced composition suitable for an About Us craftsmanship values section.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/guide-blouse",
+        "file": "assets/images/services/guide-blouse.webp",
+        "generationFile": "exec-daf47020-7373-4b0a-8d56-2e0d2f989420.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph of ivory custom blouse on a dress form, fine neckline and sleeve details. Warm walnut atelier, muted burgundy, ivory linen, soft window light, refined natural texture, landscape 4:3 composition. No text, no watermark, no logo. For hands scenes show hands only, no cropped heads. For garments include the complete garment with breathing room.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/guide-suit",
+        "file": "assets/images/services/guide-suit.webp",
+        "generationFile": "exec-f0f86851-bc0c-421c-9c27-2f387e2907cf.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph of elegant burgundy women's tailored suit on a dress form. Warm walnut atelier, muted burgundy, ivory linen, soft window light, refined natural texture, landscape 4:3 composition. No text, no watermark, no logo. For hands scenes show hands only, no cropped heads. For garments include the complete garment with breathing room.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/guide-kids",
+        "file": "assets/images/services/guide-kids.webp",
+        "generationFile": "exec-86e36ec4-226b-4c40-8726-aef8e7906168.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph of small cream child's occasion dress on a wooden hanger. Warm walnut atelier, muted burgundy, ivory linen, soft window light, refined natural texture, landscape 4:3 composition. No text, no watermark, no logo. For hands scenes show hands only, no cropped heads. For garments include the complete garment with breathing room.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/guide-alterations",
+        "file": "assets/images/services/guide-alterations.webp",
+        "generationFile": "exec-54bf5217-13b6-40e4-8401-7b257298118e.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph of tailor's hands pinning the hem of a linen garment. Warm walnut atelier, muted burgundy, ivory linen, soft window light, refined natural texture, landscape 4:3 composition. No text, no watermark, no logo. For hands scenes show hands only, no cropped heads. For garments include the complete garment with breathing room.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "services/consultation-background",
+        "file": "assets/images/services/consultation-background.webp",
+        "generationFile": "exec-6b9a8f48-2168-4814-a4f8-619fc8e6f858.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph of boutique atelier consultation table with folded textiles and sketchbook, no people. Warm walnut atelier, muted burgundy, ivory linen, soft window light, refined natural texture, landscape 4:3 composition. No text, no watermark, no logo. For hands scenes show hands only, no cropped heads. For garments include the complete garment with breathing room.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "service-details/overview-craft",
+        "file": "assets/images/service-details/overview-craft.webp",
+        "generationFile": "exec-e0c94d4b-3b1a-422c-a8f5-70d771843362.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph of close-up artisan hands carefully hand finishing an ivory blouse, needle and thread. Warm walnut atelier, muted burgundy, ivory linen, soft window light, refined natural texture, landscape 4:3 composition. No text, no watermark, no logo. For hands scenes show hands only, no cropped heads. For garments include the complete garment with breathing room.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "service-details/process-craft",
+        "file": "assets/images/service-details/process-craft.webp",
+        "generationFile": "exec-55e5c033-0ac1-4aff-bb82-fd7f38480830.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph of tailor's hands tracing a paper blouse pattern on burgundy fabric with brass scissors nearby. Warm walnut atelier, muted burgundy, ivory linen, soft window light, refined natural texture, landscape 4:3 composition. No text, no watermark, no logo. For hands scenes show hands only, no cropped heads. For garments include the complete garment with breathing room.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "pricing/blouse-background",
+        "file": "assets/images/pricing/blouse-background.webp",
+        "generationFile": "exec-ee6e1bd2-90e0-4adf-970a-7c83fc4f31bd.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph: classic ivory Indian sari blouse on a dress form, neatly tailored short sleeves. Ivory, burgundy and muted natural colors, warm window light, refined boutique atelier, no text or logo or watermark, landscape 4:3. Complete garments with breathing room, no cropped human faces. Suitable website background with quiet composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "pricing/designer-background",
+        "file": "assets/images/pricing/designer-background.webp",
+        "generationFile": "exec-c424a7b9-fdd0-45e1-a04f-16ba53f027ed.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph: designer burgundy sari blouse with refined gold embroidery on a dress form. Ivory, burgundy and muted natural colors, warm window light, refined boutique atelier, no text or logo or watermark, landscape 4:3. Complete garments with breathing room, no cropped human faces. Suitable website background with quiet composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "pricing/kurti-background",
+        "file": "assets/images/pricing/kurti-background.webp",
+        "generationFile": "exec-a32f89b6-1bb6-492d-a14e-334652fcd8b1.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph: complete elegant oatmeal linen kurti on a hanger. Ivory, burgundy and muted natural colors, warm window light, refined boutique atelier, no text or logo or watermark, landscape 4:3. Complete garments with breathing room, no cropped human faces. Suitable website background with quiet composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "pricing/suit-background",
+        "file": "assets/images/pricing/suit-background.webp",
+        "generationFile": "exec-3da362b1-046a-4c3e-9e6e-e524f44409b2.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph: coordinated women's sage tunic and trouser set displayed in an atelier. Ivory, burgundy and muted natural colors, warm window light, refined boutique atelier, no text or logo or watermark, landscape 4:3. Complete garments with breathing room, no cropped human faces. Suitable website background with quiet composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "pricing/quote-background",
+        "file": "assets/images/pricing/quote-background.webp",
+        "generationFile": "exec-bd8ab4f9-37ff-4da8-99c3-db5d4aa268b9.png",
+        "subject": "Premium photorealistic bespoke tailoring editorial photograph: warm walnut bespoke tailoring consultation table with fabric swatches, paper sketches, tape measure and brass scissors, softly lit boutique interior, no people. Ivory, burgundy and muted natural colors, warm window light, refined boutique atelier, no text or logo or watermark, landscape 4:3. Complete garments with breathing room, no cropped human faces. Suitable website background with quiet composition.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "utility/coming-soon",
+        "file": "assets/images/utility/coming-soon.webp",
+        "generationFile": "exec-992a29b5-a434-4542-b413-e12aa7afdec0.png",
+        "subject": "A premium boutique tailoring studio preparing a new collection: complete ivory and burgundy garments on a rail, linen curtains, wooden worktable, brass scissors, warm morning window light, no people. Photorealistic editorial photography, landscape 4:3, no text, no logo, no watermark.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "utility/not-found",
+        "file": "assets/images/utility/not-found.webp",
+        "generationFile": "exec-1e47c923-05e3-43ec-8350-e21facec93ad.png",
+        "subject": "A welcoming bespoke tailoring atelier doorway with a burgundy garment on a dress form and a wooden cutting table, soft natural light, ivory linen fabrics, quiet refined atmosphere, no people. Photorealistic editorial photography, landscape 4:3, no text, no logo, no watermark.",
+        "tool": "Built-in imagegen"
+    }
+]

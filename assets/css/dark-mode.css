@@ -1,0 +1,47 @@
+/* Each semantic surface derives its colours from these tokens. */
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --primary: #d89aae;
+    --primary-hover: #e8b6c7;
+    --accent: #d8b780;
+    --bg: #171417;
+    --alt: #211c20;
+    --card: #292329;
+    --text: #f7f1ee;
+    --muted: #c6b9be;
+    --border: #453a40;
+}
+[data-theme="dark"] .btn-primary,
+[data-theme="dark"] .filter-bar button[aria-pressed="true"] {
+    color: #21141a;
+}
+[data-theme="dark"] .btn-primary:hover,
+[data-theme="dark"] .btn-outline:hover {
+    color: #21141a;
+}
+[data-theme="dark"] .announcement {
+    background: #38222c;
+    color: #f7f1ee;
+}
+[data-theme="dark"] .announcement a {
+    color: #f7f1ee;
+}
+[data-theme="dark"] .site-footer {
+    background: #211c20;
+}
+[data-theme="dark"] .brand img {
+    filter: brightness(0) saturate(100%) invert(74%) sepia(19%) saturate(664%) hue-rotate(293deg)
+        brightness(91%) contrast(86%);
+}
+[data-theme="dark"] .field-error {
+    color: #ffb3c3;
+}
+[data-theme="dark"] [aria-invalid="true"] {
+    border-color: #ffb3c3;
+}
+[data-theme="dark"] .map-placeholder {
+    background: #292329;
+}
+[data-theme="dark"] .map-blocks {
+    opacity: 0.18;
+}

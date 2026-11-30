@@ -1,0 +1,27 @@
+/* Direction is inherited. Logical spacing mirrors all major grids and controls. */
+html[dir="rtl"] {
+    text-align: right;
+}
+[dir="rtl"] .ui-icon-arrow-up-right,
+[dir="rtl"] .ui-icon-arrow-left,
+[dir="rtl"] .ui-icon-arrow-right {
+    transform: scaleX(-1);
+}
+[dir="rtl"] .testimonials-featured figure:first-child {
+    padding-right: 0;
+    padding-left: 45px;
+}
+[dir="rtl"] .brand-sub {
+    text-align: center;
+}
+[dir="rtl"] .article-header,
+[dir="rtl"] .utility-page,
+[dir="rtl"] .quote-panel,
+[dir="rtl"] .article-closing {
+    text-align: center;
+}
+@media (max-width: 767px) {
+    [dir="rtl"] .testimonials-featured figure:first-child {
+        padding-left: 0;
+    }
+}

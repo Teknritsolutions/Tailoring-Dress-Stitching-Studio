@@ -1,0 +1,37 @@
+[
+    {
+        "name": "about/promise",
+        "file": "assets/images/about/promise.webp",
+        "generationFile": "exec-1a1b1cc9-6808-4f78-a1b4-d398bdf73cd6.png",
+        "subject": "Immaculate hand finished ivory silk lining seam closeup",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/article-6",
+        "file": "assets/images/blog/article-6.webp",
+        "generationFile": "exec-8c62f577-b0e7-48b6-9a9c-3cd9f60d53e2.png",
+        "subject": "Immaculate French seam on cream silk closeup",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "home-2/fabric-1",
+        "file": "assets/images/home-2/fabric-1.webp",
+        "generationFile": "exec-6465af02-5257-4265-a463-011eafa64701.png",
+        "subject": "Ivory cotton macro texture",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "blog/featured",
+        "file": "assets/images/blog/featured.webp",
+        "generationFile": "exec-9e1c1e07-43f5-4118-89f3-33ae6e3f6c1a.png",
+        "subject": "Tailor hands comparing cotton silk fabric swatches beside window",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "gallery/pairing-1",
+        "file": "assets/images/gallery/pairing-1.webp",
+        "generationFile": "exec-0bff52c6-9a45-4a21-9c43-f43bf22c7446.png",
+        "subject": "Ivory linen beside plum silk fabric on walnut table",
+        "tool": "Built-in imagegen"
+    }
+]

@@ -1,0 +1,6 @@
+assets/css/bootstrap.min.css
+assets/css/bootstrap-icons.min.css
+assets/js/bootstrap.bundle.min.js
+node_modules/
+tests/references/
+tests/screenshots/

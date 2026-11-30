@@ -1,0 +1,23 @@
+[
+    {
+        "name": "testimonials/priya-editorial",
+        "file": "assets/images/testimonials/priya-editorial.webp",
+        "generationFile": "exec-f827a4c0-ea8f-4dc9-a56b-88b2570ed852.png",
+        "subject": "Use case: photorealistic-natural. Create one professional head-and-shoulders portrait of a fictional Indian woman in her early thirties, shoulder-length dark hair, beige linen blouse, three-quarter pose. Friendly natural expression, authentic realistic face, softly blurred warm ivory studio background, gentle natural window lighting, elegant boutique tailoring website client portrait. Face centered with generous room around the head so it can be cropped into a small circular avatar. No text, logos or watermark. Single square photograph.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "testimonials/meera-editorial",
+        "file": "assets/images/testimonials/meera-editorial.webp",
+        "generationFile": "exec-8d014027-29a1-4172-a734-e815ba83b520.png",
+        "subject": "Use case: photorealistic-natural. Create one professional head-and-shoulders portrait of a fictional Indian woman in her early forties, long dark hair tied back, cream blouse, slightly side-on pose. Friendly natural expression, authentic realistic face, softly blurred warm ivory studio background, gentle natural window lighting, elegant boutique tailoring website client portrait. Face centered with generous room around the head so it can be cropped into a small circular avatar. No text, logos or watermark. Single square photograph.",
+        "tool": "Built-in imagegen"
+    },
+    {
+        "name": "testimonials/aditi-editorial",
+        "file": "assets/images/testimonials/aditi-editorial.webp",
+        "generationFile": "exec-e5335663-dc38-4c8e-b9c9-b1a66ea77998.png",
+        "subject": "Use case: photorealistic-natural. Create one professional head-and-shoulders portrait of a fictional Indian woman in her late twenties, wavy dark hair, soft burgundy blouse, gentle three-quarter pose. Friendly natural expression, authentic realistic face, softly blurred warm ivory studio background, gentle natural window lighting, elegant boutique tailoring website client portrait. Face centered with generous room around the head so it can be cropped into a small circular avatar. No text, logos or watermark. Single square photograph.",
+        "tool": "Built-in imagegen"
+    }
+]

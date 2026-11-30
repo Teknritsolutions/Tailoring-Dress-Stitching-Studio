@@ -1,0 +1,230 @@
+{
+    "checks": [
+        {
+            "page": "home-2",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "about",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "services",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "service-details",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "pricing",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "blog",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "blog-details",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "about",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "services",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "service-details",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "pricing",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "blog",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "blog-details",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "about",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "services",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "service-details",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "pricing",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "blog",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "blog-details",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "about",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "services",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "service-details",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "pricing",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "blog",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "blog-details",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "about",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "services",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "service-details",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "fabric-gallery",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "pricing",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "blog",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "blog-details",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 1440,
+            "errors": []
+        }
+    ],
+    "errors": []
+}

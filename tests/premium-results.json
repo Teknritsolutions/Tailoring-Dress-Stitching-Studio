@@ -1,0 +1,125 @@
+{
+    "checks": [
+        {
+            "page": "index",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 320,
+            "errors": []
+        },
+        {
+            "page": "index",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 390,
+            "errors": []
+        },
+        {
+            "page": "index",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 768,
+            "errors": []
+        },
+        {
+            "page": "index",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 1024,
+            "errors": []
+        },
+        {
+            "page": "index",
+            "width": 1280,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 1280,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 1280,
+            "errors": []
+        },
+        {
+            "page": "index",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 1440,
+            "errors": []
+        },
+        {
+            "page": "index",
+            "width": 1920,
+            "errors": []
+        },
+        {
+            "page": "home-2",
+            "width": 1920,
+            "errors": []
+        },
+        {
+            "page": "contact",
+            "width": 1920,
+            "errors": []
+        },
+        {
+            "feature": "RTL toggle, label and cross-page persistence"
+        },
+        {
+            "feature": "Primary button focus/active",
+            "theme": "light",
+            "before": "rgb(112, 47, 70)",
+            "active": "rgb(88, 35, 55)"
+        },
+        {
+            "feature": "Primary button focus/active",
+            "theme": "dark",
+            "before": "rgb(132, 78, 98)",
+            "active": "rgb(232, 182, 199)"
+        }
+    ],
+    "errors": []
+}

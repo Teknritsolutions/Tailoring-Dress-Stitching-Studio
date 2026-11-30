@@ -1,0 +1,776 @@
+[
+    {
+        "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/index.html",
+        "status": 200,
+        "headings": [
+            "Weekly fresh produce from\n                    \n                    local farms to your table",
+            "A local CSA built for real weekly routines.",
+            "How the Pure Fields membership works each week.",
+            "Flexible CSA plans and seasonal add-ons.",
+            "A simple subscription flow from plan selection to weekly pickup.",
+            "Short reads for members who want better meals and better timing.",
+            "What members say after the first few deliveries."
+        ],
+        "navigation": [
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/index.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/home-page-2.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/about.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/products.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/contact-us.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/dashboards/admin-dashboard.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/dashboards/user-dashboard.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/cart.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/auth/login.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/products.html#plans",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/products.html#addons",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog-details.html?article=weekly-box",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog-details.html?article=family-box-dinners",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog-details.html?article=pause-skip-week",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/privacy-policy.html",
+            "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/terms-and-conditions.html"
+        ],
+        "pages": [
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/index.html",
+                "status": 200,
+                "headings": [
+                    "Weekly fresh produce from\n                    \n                    local farms to your table",
+                    "A local CSA built for real weekly routines.",
+                    "How the Pure Fields membership works each week.",
+                    "Flexible CSA plans and seasonal add-ons.",
+                    "A simple subscription flow from plan selection to weekly pickup.",
+                    "Short reads for members who want better meals and better timing.",
+                    "What members say after the first few deliveries."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/home-page-2.html",
+                "status": 200,
+                "headings": [
+                    "Seasonal produce, flexible plans,and local farm delivery",
+                    "Seasonal Produce AndFarm Add-Ons",
+                    "Subscription plans  for every kind of kitchen.",
+                    "Built on local trust\n                    and seasonal consistency.",
+                    "What members notice first.",
+                    "Seasonal recipes, storage tips, and updates for CSA members"
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/about.html",
+                "status": 200,
+                "headings": [
+                    "The mission and people behind our weekly harvest boxes.",
+                    "Seasonal crops packed across the year",
+                    "Years building local farm relationships",
+                    "Member households served on active routes",
+                    "Nearby growers contributing through the season",
+                    "Quality is built in the field, not added later in the supply chain.",
+                    "Meet the people behind the weekly route.",
+                    "From harvest planning to the box at your door.",
+                    "Visit the farm, ask a question, or talk to our member support team."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/products.html",
+                "status": 200,
+                "headings": [
+                    "Weekly fresh produce from local farms.",
+                    "Choose the box that fits your week.",
+                    "A sample weekly box, laid out like a clean catalog spread.",
+                    "Boxes change with the harvest.",
+                    "Local routes, clear handoff windows.",
+                    "A simple loop built for recurring orders.",
+                    "Extend the box with pantry and market staples.",
+                    "We source close to home and pack for freshness, not shelf life.",
+                    "Questions members usually ask before subscribing."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog.html",
+                "status": 200,
+                "headings": [
+                    "Recipes, farm updates, seasonal harvest news, and CSA tips.",
+                    "Spring roots and leafy greens are leading the box.",
+                    "What’s in this week’s box and how to use it well.",
+                    "Fresh reading for this season.",
+                    "Spring roots, herbs, and tender greens are at their best right now.",
+                    "Fast ideas for what arrives this week.",
+                    "The people behind the pickup table matter as much as the produce.",
+                    "Simple reads for members who want the system to feel easier.",
+                    "Get harvest alerts, new recipes, and farm notes by email.",
+                    "Like the journal? Start with the box that matches how you cook."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/contact-us.html",
+                "status": 200,
+                "headings": [
+                    "Get in touch with our farm team.",
+                    "Most member requests are handled within 24 to 48 hours.",
+                    "Send the team a message.",
+                    "Need a faster answer?",
+                    "Visit the farm or find your pickup point."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/dashboards/admin-dashboard.html",
+                "status": 200,
+                "headings": ["Morning board", "Signals to review"]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/dashboards/user-dashboard.html",
+                "status": 200,
+                "headings": [
+                    "Next delivery",
+                    "Subscription controls",
+                    "This week’s preview",
+                    "Recent account activity"
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/cart.html",
+                "status": 200,
+                "headings": ["No plan selected"]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/auth/login.html",
+                "status": 200,
+                "headings": ["Welcome Back"]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/products.html#plans",
+                "status": 200,
+                "headings": [
+                    "Weekly fresh produce from local farms.",
+                    "Choose the box that fits your week.",
+                    "A sample weekly box, laid out like a clean catalog spread.",
+                    "Boxes change with the harvest.",
+                    "Local routes, clear handoff windows.",
+                    "A simple loop built for recurring orders.",
+                    "Extend the box with pantry and market staples.",
+                    "We source close to home and pack for freshness, not shelf life.",
+                    "Questions members usually ask before subscribing."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/products.html#addons",
+                "status": 200,
+                "headings": [
+                    "Weekly fresh produce from local farms.",
+                    "Choose the box that fits your week.",
+                    "A sample weekly box, laid out like a clean catalog spread.",
+                    "Boxes change with the harvest.",
+                    "Local routes, clear handoff windows.",
+                    "A simple loop built for recurring orders.",
+                    "Extend the box with pantry and market staples.",
+                    "We source close to home and pack for freshness, not shelf life.",
+                    "Questions members usually ask before subscribing."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog-details.html?article=weekly-box",
+                "status": 200,
+                "headings": [
+                    "What’s in this week’s CSA box?",
+                    "Seasonal notes from the current route.",
+                    "This article matches the current early-spring box pattern.",
+                    "Use it well this week.",
+                    "Packed from nearby growers on short field-to-pack timelines.",
+                    "Keep reading through the season.",
+                    "Move from the journal into the box."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog-details.html?article=family-box-dinners",
+                "status": 200,
+                "headings": [
+                    "What’s in this week’s CSA box?",
+                    "Seasonal notes from the current route.",
+                    "This article matches the current early-spring box pattern.",
+                    "Use it well this week.",
+                    "Packed from nearby growers on short field-to-pack timelines.",
+                    "Keep reading through the season.",
+                    "Move from the journal into the box."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/blog-details.html?article=pause-skip-week",
+                "status": 200,
+                "headings": [
+                    "What’s in this week’s CSA box?",
+                    "Seasonal notes from the current route.",
+                    "This article matches the current early-spring box pattern.",
+                    "Use it well this week.",
+                    "Packed from nearby growers on short field-to-pack timelines.",
+                    "Keep reading through the season.",
+                    "Move from the journal into the box."
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/privacy-policy.html",
+                "status": 200,
+                "headings": [
+                    "How Pure Fields handles member data.",
+                    "Information We Collect",
+                    "How We Use Information",
+                    "Delivery, Billing, And Support Records",
+                    "Sharing And Retention",
+                    "Your Choices"
+                ]
+            },
+            {
+                "url": "https://teknritsolutions-2.github.io/Local-Farm-or-Community-Supported-Agriculture-CSA-/pages/public/terms-and-conditions.html",
+                "status": 200,
+                "headings": [
+                    "Membership, billing, and delivery terms.",
+                    "Membership And Orders",
+                    "Account Responsibilities",
+                    "Delivery And Pickup Changes",
+                    "Billing, Pauses, And Cancellations",
+                    "Site Use And Contact"
+                ]
+            }
+        ]
+    },
+    {
+        "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/index.html",
+        "status": 200,
+        "headings": [
+            "Crafting Unforgettable Luxury Events",
+            "Luxury Planning, Seamlessly Curated",
+            "Celebrations Crafted with Vision",
+            "Your Celebration, Thoughtfully Crafted",
+            "Designing Experiences, Not Just Events",
+            "Luxury Collections, Tailored to Your Vision",
+            "Every Celebration, A Lasting Memory",
+            "Let&#8217;s Create Something Extraordinary"
+        ],
+        "navigation": [
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/index.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/homepage2.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/about.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/services.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/pricing.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/contact.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/userdashboard.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/admindashboard.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/login.html",
+            "https://teknrit-maker.github.io/High-End-Event-Planning/pages/register.html"
+        ],
+        "pages": [
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/index.html",
+                "status": 200,
+                "headings": [
+                    "Crafting Unforgettable Luxury Events",
+                    "Luxury Planning, Seamlessly Curated",
+                    "Celebrations Crafted with Vision",
+                    "Your Celebration, Thoughtfully Crafted",
+                    "Designing Experiences, Not Just Events",
+                    "Luxury Collections, Tailored to Your Vision",
+                    "Every Celebration, A Lasting Memory",
+                    "Let&#8217;s Create Something Extraordinary"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/homepage2.html",
+                "status": 200,
+                "headings": [
+                    "Designing Elegant Experiences",
+                    "Designed for Seamless Event Experiences",
+                    "Where Luxury Meets Precision",
+                    "Curated Moodboards for Every Vision",
+                    "Plan Smarter, Execute Seamlessly",
+                    "Designed for Every Celebration",
+                    "Luxury Experiences, Told by Our Clients",
+                    "Start Planning Smarter Today"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/about.html",
+                "status": 200,
+                "headings": [
+                    "Crafting Experiences That Define Moments",
+                    "Our Story",
+                    "Meet the Vision Behind IMPERIA",
+                    "Principles That Define IMPERIA",
+                    "From Vision to Iconic Experiences",
+                    "Numbers That Define Excellence",
+                    "Let’s Create Something Exceptional"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/services.html",
+                "status": 200,
+                "headings": [
+                    "Luxury Services, Seamlessly Delivered",
+                    "Curated Experiences for Every Occasion",
+                    "Bespoke Wedding Planning",
+                    "From Vision to Execution",
+                    "Luxury Packages Tailored for You",
+                    "Signature Experiences We’ve Crafted",
+                    "Start Your Experience with IMPERIA"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/pricing.html",
+                "status": 200,
+                "headings": [
+                    "Luxury Experiences, Transparent Pricing",
+                    "Choose the Right Experience",
+                    "What You’re Investing In",
+                    "Ready to Plan Your Event?"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/contact.html",
+                "status": 200,
+                "headings": ["Let's Begin Your Experience", "Your Event Begins Here"]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/userdashboard.html",
+                "status": 200,
+                "headings": [
+                    "Welcome back, Isabella",
+                    "Upcoming Celebrations",
+                    "Design Direction",
+                    "Trusted Partners",
+                    "Production Milestones",
+                    "Concierge Inbox",
+                    "Account Preferences"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/admindashboard.html",
+                "status": 200,
+                "headings": [
+                    "Welcome back, Ava",
+                    "Client Portfolio",
+                    "Elite Partners",
+                    "Upcoming Commitments",
+                    "Studio Assets",
+                    "Team Inbox",
+                    "Insights & Growth",
+                    "Studio Preferences"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/login.html",
+                "status": 200,
+                "headings": ["Welcome Back to Your Private Studio", "Sign In"]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/High-End-Event-Planning/pages/register.html",
+                "status": 200,
+                "headings": ["Begin Your Luxury Journey", "Create Account"]
+            }
+        ]
+    },
+    {
+        "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/index.html",
+        "status": 200,
+        "headings": [
+            "Explore Stories From Independent Bookshops",
+            "Featured Books",
+            "Staff Picks",
+            "Browse Book Categories",
+            "What Our Readers Say",
+            "Bookstore Moments",
+            "Author Events",
+            "Subscribe to Our Newsletter"
+        ],
+        "navigation": [
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/index.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/Home%20page%202.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/services.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/blog.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/about.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/contact.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/Admin%20Dashboard.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/User%20Dashboard.html",
+            "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/login.html"
+        ],
+        "pages": [
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/index.html",
+                "status": 200,
+                "headings": [
+                    "Explore Stories From Independent Bookshops",
+                    "Featured Books",
+                    "Staff Picks",
+                    "Browse Book Categories",
+                    "What Our Readers Say",
+                    "Bookstore Moments",
+                    "Author Events",
+                    "Subscribe to Our Newsletter"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/Home%20page%202.html",
+                "status": 200,
+                "headings": [
+                    "A Home for Book Lovers & Story Seekers",
+                    "Curated Book Collections",
+                    "Staff Picks",
+                    "Upcoming Author Events",
+                    "Bookstore Moments",
+                    "Stay Updated with New Books"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/services.html",
+                "status": 200,
+                "headings": [
+                    "Book Services That Feel Personal",
+                    "Our Bookstore Services",
+                    "Find Your Next Favorite Book",
+                    "Join Our Book Clubs",
+                    "Book Subscription Boxes",
+                    "Frequently Asked Questions"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/blog.html",
+                "status": 200,
+                "headings": [
+                    "Stories, Reviews & Literary Discoveries",
+                    "Featured Article",
+                    "Latest Articles",
+                    "Book Review Highlights",
+                    "Author Spotlight"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/about.html",
+                "status": 200,
+                "headings": [
+                    "A Place Where Stories Live",
+                    "Our Story",
+                    "Our Book Community",
+                    "Visit Our Bookshop"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/contact.html",
+                "status": 200,
+                "headings": ["Let’s Talk About Books", "Get in Touch"]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/Admin%20Dashboard.html",
+                "status": 200,
+                "headings": [
+                    "Dashboard",
+                    "$45,231",
+                    "1,204",
+                    "23",
+                    "450",
+                    "38",
+                    "3.2%",
+                    "Users",
+                    "Products",
+                    "Analytics",
+                    "Settings"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/User%20Dashboard.html",
+                "status": 200,
+                "headings": [
+                    "Dashboard",
+                    "24",
+                    "1,540",
+                    "2",
+                    "My Orders",
+                    "Wishlist",
+                    "Products",
+                    "Reading Goals",
+                    "Recommendations",
+                    "Profile",
+                    "Support"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/Local-Indie-Bookstore/pages/login.html",
+                "status": 200,
+                "headings": ["A World of Stories Awaits", "Welcome Back"]
+            }
+        ]
+    },
+    {
+        "url": "https://teknrit-maker.github.io/FoodTruck/Pages/menu.html",
+        "status": 200,
+        "headings": [
+            "Explore Our Delicious Menu",
+            "Browse Our Menu",
+            "BBQ Chicken Signature Pizza",
+            "Craving Something Delicious?",
+            "Food Name"
+        ],
+        "navigation": [
+            "https://teknrit-maker.github.io/FoodTruck/Pages/index.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/home2.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/menu.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/about.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/blog.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/schedule.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/catering.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/contact.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/login.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/contact.html#bookingForm",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/blogdetails.html",
+            "https://teknrit-maker.github.io/FoodTruck/Pages/register.html"
+        ],
+        "pages": [
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/index.html",
+                "status": 200,
+                "headings": [
+                    "Delicious Food \n              From Our Mobile Kitchen",
+                    "Popular Dishes",
+                    "Where to Find Us This Week",
+                    "About Our Food Truck",
+                    "Catering & Private Events",
+                    "What Our Customers Say",
+                    "Book Our Food Truck for Your Next Event"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/home2.html",
+                "status": 200,
+                "headings": [
+                    "Authentic Street Food\nMade Fresh Daily",
+                    "Serving Fresh Street Food With Passion",
+                    "Our Delicious Creations",
+                    "Weekly Truck Schedule",
+                    "Popular Dishes",
+                    "Follow Our Food Journey",
+                    "Meet the Culinary Team",
+                    "Book Our Food Truck For Your Next Event"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/menu.html",
+                "status": 200,
+                "headings": [
+                    "Explore Our Delicious Menu",
+                    "Browse Our Menu",
+                    "BBQ Chicken Signature Pizza",
+                    "Craving Something Delicious?",
+                    "Food Name"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/about.html",
+                "status": 200,
+                "headings": [
+                    "Our Food Truck Story",
+                    "Our Journey from Passion to Flavor",
+                    "Why Choose Our Food Truck",
+                    "Meet the Culinary Team",
+                    "Ready to Taste Our Street Food?"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/blog.html",
+                "status": 200,
+                "headings": ["The Story Behind Our Food Truck", "Follow Our Food Journey"]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/schedule.html",
+                "status": 200,
+                "headings": [
+                    "Find Our Food Truck",
+                    "Weekly Truck Schedule",
+                    "Upcoming Food Truck Events",
+                    "Book Our Food Truck for Your Next Event"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/catering.html",
+                "status": 200,
+                "headings": ["Food Truck Catering", "Catering Menu", "Catering Packages"]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/contact.html",
+                "status": 200,
+                "headings": [
+                    "Book Our Food Truck",
+                    "Perfect for Every Event",
+                    "Book Our Food Truck"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/login.html",
+                "status": 200,
+                "headings": ["Sign in to StreetBite"]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/contact.html#bookingForm",
+                "status": 200,
+                "headings": [
+                    "Book Our Food Truck",
+                    "Perfect for Every Event",
+                    "Book Our Food Truck"
+                ]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/blogdetails.html",
+                "status": 200,
+                "headings": ["The Story Behind Our Food Truck"]
+            },
+            {
+                "url": "https://teknrit-maker.github.io/FoodTruck/Pages/register.html",
+                "status": 200,
+                "headings": ["Join the StreetBite crew"]
+            }
+        ]
+    },
+    {
+        "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/",
+        "status": 200,
+        "headings": [
+            "Design-led yarns for modern makers.",
+            "Atelier Picks",
+            "Signature Pattern Library",
+            "Crafted For Modern Makers",
+            "Loved By Yarn Makers",
+            "Pricing Built for Modern Studios",
+            "Latest From The Atelier",
+            "Start your next masterpiece with our premium yarn library."
+        ],
+        "navigation": [
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/index.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/home%20page2.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/about.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/products.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/blog.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/contact.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/user%20dashboard.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/admin%20dashbaord.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/login.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/blog%20details.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/privacy.html",
+            "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/terms.html"
+        ],
+        "pages": [
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/index.html",
+                "status": 200,
+                "headings": [
+                    "Design-led yarns for modern makers.",
+                    "Atelier Picks",
+                    "Signature Pattern Library",
+                    "Crafted For Modern Makers",
+                    "Loved By Yarn Makers",
+                    "Pricing Built for Modern Studios",
+                    "Latest From The Atelier",
+                    "Start your next masterpiece with our premium yarn library."
+                ]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/home%20page2.html",
+                "status": 200,
+                "headings": [
+                    "Craft with intention, styled for the modern atelier.",
+                    "Rated 4.9/5 by boutique studios worldwide",
+                    "Common Challenges",
+                    "Our Solution",
+                    "Powerful Features",
+                    "How It Works",
+                    "Signature Pattern Library",
+                    "Loved By Yarn Makers",
+                    "Flexible Plans for Every Studio",
+                    "Start Your Craft Journey Today"
+                ]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/about.html",
+                "status": 200,
+                "headings": [
+                    "Crafting Stories Through Every Thread",
+                    "From a Single Thread to a Creative Movement",
+                    "Mission & Vision",
+                    "10,000+",
+                    "500+",
+                    "4.9",
+                    "50+",
+                    "By The Numbers",
+                    "10,000+",
+                    "500+",
+                    "4.9",
+                    "50+",
+                    "Meet The Makers",
+                    "What We Stand For",
+                    "Loved By Creative Studios"
+                ]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/products.html",
+                "status": 200,
+                "headings": [
+                    "Premium Yarn Kit",
+                    "Premium Handmade Yarn Kit",
+                    "Designed For Premium Crafting",
+                    "Made To Feel Exceptional",
+                    "Crafted for Creators Who Value Quality",
+                    "Every Angle, Every Texture",
+                    "You May Also Like",
+                    "Craft With Confidence",
+                    "Frequently Asked Questions"
+                ]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/blog.html",
+                "status": 200,
+                "headings": [
+                    "Crafting Stories Through Every Thread:\n      Why Handmade Matters More Than Ever",
+                    "Featured Articles",
+                    "Latest Articles",
+                    "Start Your Creative Journey"
+                ]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/contact.html",
+                "status": 200,
+                "headings": [
+                    "Let's Create Something Beautiful Together",
+                    "Tell Us About Your Project",
+                    "Get in Touch",
+                    "Choose Your Inquiry",
+                    "Need quick help?"
+                ]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/user%20dashboard.html",
+                "status": 200,
+                "headings": ["Client Dashboard"]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/admin%20dashbaord.html",
+                "status": 200,
+                "headings": ["Admin Dashboard"]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/login.html",
+                "status": 200,
+                "headings": ["Welcome back to your Atelier", "Sign in"]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/blog%20details.html",
+                "status": 200,
+                "headings": ["Admin Dashboard"]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/privacy.html",
+                "status": 404,
+                "headings": ["404"]
+            },
+            {
+                "url": "https://ravivarmaadepu123.github.io/boutique-yarn-and-craft-supply/pages/terms.html",
+                "status": 404,
+                "headings": ["404"]
+            }
+        ]
+    }
+]

@@ -1,0 +1,138 @@
+[
+    {
+        "width": 320,
+        "paragraph": {
+            "size": "16px",
+            "family": "Inter, Arial, sans-serif",
+            "weight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal"
+        },
+        "copy": [
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            }
+        ],
+        "overflow": false
+    },
+    {
+        "width": 390,
+        "paragraph": {
+            "size": "16px",
+            "family": "Inter, Arial, sans-serif",
+            "weight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal"
+        },
+        "copy": [
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            }
+        ],
+        "overflow": false
+    },
+    {
+        "width": 768,
+        "paragraph": {
+            "size": "16px",
+            "family": "Inter, Arial, sans-serif",
+            "weight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal"
+        },
+        "copy": [
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            }
+        ],
+        "overflow": false
+    },
+    {
+        "width": 1440,
+        "paragraph": {
+            "size": "16px",
+            "family": "Inter, Arial, sans-serif",
+            "weight": "400",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal"
+        },
+        "copy": [
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            },
+            {
+                "size": "16px",
+                "family": "Inter, Arial, sans-serif",
+                "weight": "400",
+                "lineHeight": "28.8px",
+                "letterSpacing": "normal"
+            }
+        ],
+        "overflow": false
+    }
+]
