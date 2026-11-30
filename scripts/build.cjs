@@ -1960,10 +1960,18 @@ for (const [file, p] of Object.entries(pages)) {
         '<script src="../assets/js/bootstrap.bundle.min.js" defer></script><script src="../assets/js/icons.js" defer></script><script src="../assets/js/main.js" defer></script><script src="../assets/js/gallery.js" defer></script><script src="../assets/js/forms.js" defer></script><script src="../assets/js/selects.js" defer></script></body></html>';
     write("pages/" + file + ".html", html);
 }
-write(
-    "index.html",
-    '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="0;url=pages/index.html"><title>Aurel Atelier — Tailoring & Dress Studio</title><meta name="description" content="Discover personal tailoring and thoughtful custom stitching."><link rel="icon" href="assets/icons/favicon.svg"><link rel="stylesheet" href="assets/css/style.css"></head><body><main class="redirect-page"><h1>Aurel Atelier</h1><p>Thoughtfully measured. Beautifully made.</p><a class="btn btn-primary" href="pages/index.html">Enter the atelier</a></main></body></html>',
+// Serve Home 1 directly at the project root, with paths relative to that root.
+const rootHome = fs.readFileSync(path.join(root, "pages/index.html"), "utf8").replace(
+    /\b(href|src)="([^"]+)"/g,
+    (attribute, name, value) => {
+        if (value.startsWith("../")) return name + '="' + value.slice(3) + '"';
+        if (/^[^:#?]+\.html(?:[?#]|$)/.test(value)) {
+            return name + '="pages/' + value + '"';
+        }
+        return attribute;
+    },
 );
+write("index.html", rootHome);
 write(
     "sitemap.xml",
     '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
